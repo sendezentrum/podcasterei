@@ -1,0 +1,1634 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<!-- Made with love by pretalx v2026.2.1. -->
+<schedule>
+    <generator name="pretalx" system="pretalx.c3voc.de" version="2026.2.1" />
+    <version>0.26</version>
+    <conference>
+        <title>SUBSCRIBE 11</title>
+        <acronym>subscribe11</acronym>
+        <start>2024-10-18</start>
+        <end>2024-10-20</end>
+        <days>3</days>
+        <timeslot_duration>00:05</timeslot_duration>
+        <base_url>https://pretalx.c3voc.de</base_url>
+        
+        <time_zone_name>Europe/Berlin</time_zone_name>
+        
+        
+        <track name="Barcamp" slug="6096-barcamp"  color="#3ce8de" />
+        
+        <track name="Podcast-Tisch" slug="6097-podcast-tisch"  color="#873939" />
+        
+        <track name="Vortr&#228;ge" slug="6095-vortrage"  color="#3a8039" />
+        
+        <track name="Meta" slug="6098-meta"  color="#050505" />
+        
+    </conference>
+    <day index='1' date='2024-10-18' start='2024-10-18T04:00:00+02:00' end='2024-10-19T03:59:00+02:00'>
+        <room name='Gro&#223;er Saal' guid='647ed754-8401-4baf-86d8-6259c5579709'>
+            <event guid='c18d2116-e438-5848-b3f7-c001c04fb358' id='58183' code='YVHJZC'>
+                <room>Gro&#223;er Saal</room>
+                <title>Welcome to SUBSCRIBE11</title>
+                <subtitle></subtitle>
+                <type>Vortrag</type>
+                <date>2024-10-18T16:00:00+02:00</date>
+                <start>16:00</start>
+                <duration>01:00</duration>
+                <abstract>Begr&#252;&#223;ungsveranstaltung und Standortbestimmung der unabh&#228;ngigen deutschen Podcastszene</abstract>
+                <slug>subscribe11-58183-welcome-to-subscribe11</slug>
+                <track>Meta</track>
+                
+                <persons>
+                    <person id='9616'>Tim Pritlove</person><person id='9651'>J&#246;rn</person><person id='9661'>Orga</person>
+                </persons>
+                <language>de</language>
+                <description>Mehr als f&#252;nf Jahre sind vergangen seit der letzten SUBSCRIBE und es wird eine Herausforderung, die alte Dynamik wieder aufzunehmen, doch sind viele Projekte wie Podlove und Ultraschall immer noch wichtig und aktiv und auch die Intensit&#228;t des Podcastings hat nicht abgenommen.
+
+Podcasts sind mittlerweile komplett im Mainstream angekommen und viele Hobby-Podcaster haben dieses Hobby zum Beruf machen k&#246;nnen. Zelebrit&#228;ten und und andere Wichtigtuer haben alle Podcasts als wichtiges Outlet erkannt und die unterschiedlichsten Finanzierungsmodell werden ausprobiert.
+
+Was bleibt von der freien Szene und welche Bedeutung wird sie k&#252;nftig haben? Wir versuchen eine Standortbestimmung und Selbstreflexion.</description>
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://pretalx.c3voc.de/subscribe11/talk/YVHJZC/</url>
+                <feedback_url>https://pretalx.c3voc.de/subscribe11/talk/YVHJZC/feedback/</feedback_url>
+            </event>
+            <event guid='23116a41-b229-5eae-82eb-f53e52c1baa5' id='58203' code='C97GAF'>
+                <room>Gro&#223;er Saal</room>
+                <title>Bildet Banden! Der Weg zu einer Podcast-Kooperative.</title>
+                <subtitle></subtitle>
+                <type>Vortrag</type>
+                <date>2024-10-18T17:15:00+02:00</date>
+                <start>17:15</start>
+                <duration>00:30</duration>
+                <abstract>Ich habe beschlossen, aus meinen Projekten eine Podcast-Kooperative zu machen. Warum und wie erkl&#228;re ich hier.</abstract>
+                <slug>subscribe11-58203-bildet-banden-der-weg-zu-einer-podcast-kooperative</slug>
+                <track>Vortr&#228;ge</track>
+                
+                <persons>
+                    <person id='9625'>Thomas Brandt</person>
+                </persons>
+                <language>de</language>
+                <description>In diesen Vortrag m&#246;chte ich meine Beweggr&#252;nde f&#252;r das Gr&#252;nden einer Kooperative erkl&#228;ren. Warum dieser Ansatz f&#252;r freie Podcastende eine gute M&#246;glichkeit ist, und warum wir ihn brauchen.</description>
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://pretalx.c3voc.de/subscribe11/talk/C97GAF/</url>
+                <feedback_url>https://pretalx.c3voc.de/subscribe11/talk/C97GAF/feedback/</feedback_url>
+            </event>
+            <event guid='1ad0961e-f129-5b99-8f82-189276333da4' id='58189' code='8JFHS3'>
+                <room>Gro&#223;er Saal</room>
+                <title>Ich kann so nicht arbeide - Albtraum Comedypodcast</title>
+                <subtitle></subtitle>
+                <type>Vortrag</type>
+                <date>2024-10-18T17:45:00+02:00</date>
+                <start>17:45</start>
+                <duration>00:30</duration>
+                <abstract>Ich hatte eine lustige Podcast-Idee. In diesem Talk dreht es sich um die 10 Dinge, die ich nach einem Jahr und hundert Folgen gelernt habe. Ein Talk f&#252;r alle, die auch eine Podcast-Idee haben und nicht wissen, was auf sie zu kommt, aber danach sofort loslegen m&#246;chten.</abstract>
+                <slug>subscribe11-58189-ich-kann-so-nicht-arbeide-albtraum-comedypodcast</slug>
+                <track>Vortr&#228;ge</track>
+                <logo>/media/subscribe11/submissions/8JFHS3/cover2024_h0ueZa0.jpg</logo>
+                <persons>
+                    <person id='9620'>Danny Frede</person>
+                </persons>
+                <language>de</language>
+                <description>Wie f&#228;ngt man an? Was tun, wenn G&#228;ste kein eigenes Mikrofon haben aber auch keinen Computer? Was, wenn man im Hotel zum Interview verabredet ist, aber niemand davon wei&#223;? Sind drei Backups zu viel? Wie bleibt man Freunde, wenn man 60 Stunden miteinander redet? Wie erkl&#228;rt man der gr&#246;&#223;ten Medienagentur Deutschlands, dass das alles doch nur eine Schnapsidee ist? Wie f&#252;hlt es sich an, pl&#246;tzlich beim gr&#246;&#223;ten Comedy-Festival dabei zu sein, weil die nicht wissen, dass man nur 500 H&#246;rer*innen hat?
+
+Mit zwei Freund*innen hatte die Idee, die Kom&#246;die &quot;Kein Pardon&quot; von 1993 Minute f&#252;r Minute zu besprechen. Was nach einer witzigen Idee klingt, wurde zu einem harten Ritt. Der Talk soll motivieren, es uns trotzdem gleich zu tun. Ein Talk &#252;ber 10 Fehler, 10 Missverst&#228;ndnisse und 10 &#220;berraschungen.</description>
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://pretalx.c3voc.de/subscribe11/talk/8JFHS3/</url>
+                <feedback_url>https://pretalx.c3voc.de/subscribe11/talk/8JFHS3/feedback/</feedback_url>
+            </event>
+            <event guid='e93973e3-7892-530f-8085-c85b54c593aa' id='58186' code='TFCEPP'>
+                <room>Gro&#223;er Saal</room>
+                <title>Wie man einen (Retro-)Podcast from scratch startet</title>
+                <subtitle></subtitle>
+                <type>Vortrag</type>
+                <date>2024-10-18T19:45:00+02:00</date>
+                <start>19:45</start>
+                <duration>00:30</duration>
+                <abstract>Podcasts sind en vogue - doch wie startet man einen, wenn man absoluter Neuling ist? Neben einem spannenden Thema braucht es vor allem passende Tools f&#252;r die Produktion und Ver&#246;ffentlichung sowie eine solide inhaltliche Planung samt Branding. In diesem Talk teile ich meine Lessons Learned nach einem Jahr &quot;ThinkPad-Museum&quot;.</abstract>
+                <slug>subscribe11-58186-wie-man-einen-retro-podcast-from-scratch-startet</slug>
+                <track>Vortr&#228;ge</track>
+                
+                <persons>
+                    <person id='9618'>Christian Stankowic</person>
+                </persons>
+                <language>de</language>
+                <description>Podcasts erfreuen sich gro&#223;er Beliebtheit - das Angebot ist gr&#246;&#223;er als in absehbarer Zeit konsumiert werden k&#246;nnte. Sch&#246;n, wenn man selbst mit einem spannenden Thema zur Vielfalt beitragen m&#246;chte. Doch, wie kommt man als Neuling zum gew&#252;nschten Ergebnis? 
+
+Mit spannenden Inhalten ist ein Grundstein gelegt, der mithilfe von passendem Audio-Equipment und -Tools weiter reifen kann. Ein Branding mit Wiedererkennungswert kann den weiteren Erfolg ma&#223;geblich beeinflussen. Eine solide inhaltliche und zeitliche Planung ist notwendig - nicht zuletzt, wenn G&#228;st:innen das Format interaktiver machen sollen. Ist die Folge dann im Kasten, stellt sich die Frage nach dem Hosten des Feeds sowie der Bewerbung der jeweiligen Episoden. Zu guter Letzt kann Analytics dabei unterst&#252;tzen, mehr &#252;ber die Zuh&#246;rerschaft zu erfahren.
+
+In diesem Talk gebe ich euch einen Einblick in meine Arbeit beim ThinkPad-Museum Podcast und zeige euch meine Lessons Learned.</description>
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://pretalx.c3voc.de/subscribe11/talk/TFCEPP/</url>
+                <feedback_url>https://pretalx.c3voc.de/subscribe11/talk/TFCEPP/feedback/</feedback_url>
+            </event>
+            <event guid='7606555a-588b-5491-a810-29cd72eace0f' id='58195' code='W8P7CU'>
+                <room>Gro&#223;er Saal</room>
+                <title>Im Dunkeln ist alles viel aufregender</title>
+                <subtitle></subtitle>
+                <type>Vortrag (lang)</type>
+                <date>2024-10-18T20:30:00+02:00</date>
+                <start>20:30</start>
+                <duration>01:00</duration>
+                <abstract>Eine Zeitreise in die letzten 50 Jahre der Entwicklung individueller Kommunikation in Netzen und warum Podcasts zu einer der wichtigsten Medienformen geworden sind.</abstract>
+                <slug>subscribe11-58195-im-dunkeln-ist-alles-viel-aufregender</slug>
+                <track>Vortr&#228;ge</track>
+                <logo>/media/subscribe11/submissions/W8P7CU/things-are-more-exciting-in-the-dark_hsZCzKX.jpeg</logo>
+                <persons>
+                    <person id='9616'>Tim Pritlove</person>
+                </persons>
+                <language>de</language>
+                <description>Die Entwicklung individueller Kommunikation im Internet und seinen Vorl&#228;ufern musste viele Umwege gehen um dort zu landen, wo sie heute steht. Der Vortrag blickt zur&#252;ck auf die wichtigsten technischen und sozialen Entwicklungen im Internet, die die Basis f&#252;r Podcasts gelegt haben, wie wir sie heute kennen.</description>
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://pretalx.c3voc.de/subscribe11/talk/W8P7CU/</url>
+                <feedback_url>https://pretalx.c3voc.de/subscribe11/talk/W8P7CU/feedback/</feedback_url>
+            </event>
+            <event guid='0aea430f-db4f-5636-83c9-e11c0d8aa46e' id='58198' code='8SSSNB'>
+                <room>Gro&#223;er Saal</room>
+                <title>Community Speed-Dating: Talente entdecken, Verbindungen kn&#252;pfen</title>
+                <subtitle></subtitle>
+                <type>Workshop</type>
+                <date>2024-10-18T21:30:00+02:00</date>
+                <start>21:30</start>
+                <duration>00:45</duration>
+                <abstract>Lerne in ungezwungener Atmosph&#228;re andere Teilnehmer*innen der Subscribe 11 kennen und entdecke ihre Talente! Beim Community Speed-Dating hast du die Chance, in kurzen Gespr&#228;chen spannende Kontakte zu kn&#252;pfen, dein Netzwerk zu erweitern und dich vorzustellen. Bringe deine F&#228;higkeiten mit ein &#8211; das erste Eis ist schnell gebrochen!</abstract>
+                <slug>subscribe11-58198-community-speed-dating-talente-entdecken-verbindungen-knupfen</slug>
+                <track>Barcamp</track>
+                <logo>/media/subscribe11/submissions/8SSSNB/IMG_2399_Edited_9lOvbGe.JPG</logo>
+                <persons>
+                    <person id='9627'>Thore Jahn</person>
+                </persons>
+                <language>de</language>
+                <description>Das wichtiste zu erst: 
+1. Es wird keine peinlichen Spiele geben! 
+2. Und wir sind hier auch nicht zur romantischen Partner*innen suche! 
+
+Lerne in ungezwungener Atmosph&#228;re andere Teilnehmer*innen der Subscribe 11 kennen und entdecke ihre Talente! Beim Community Speed-Dating hast du die Chance, in kurzen Gespr&#228;chen spannende Kontakte zu kn&#252;pfen, dein Netzwerk zu erweitern und dich vorzustellen. Bringe deine F&#228;higkeiten mit ein &#8211; das erste Eis ist schnell gebrochen!
+
+Es gibt nat&#252;rlich einen kleinen vorbereiteten Rahmen mit Fragen und Anregungen, um den Einstieg zu erleichtern. Je nach Anzahl der Teilnehmenden findet das Community Speed-Dating entweder in Gruppen, in 2er-Gespr&#228;chen oder in einer gemischten Form statt.
+
+Wenn du Bedenken, Fragen oder konkrete W&#252;nsche hast, melde dich gerne bei mir!
+
+KurzGedanke@chaos.social
+podcast@kurzgedanke.me</description>
+                <recording>
+                    <license></license>
+                    <optout>true</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://pretalx.c3voc.de/subscribe11/talk/8SSSNB/</url>
+                <feedback_url>https://pretalx.c3voc.de/subscribe11/talk/8SSSNB/feedback/</feedback_url>
+            </event>
+            
+        </room>
+        
+    </day>
+    <day index='2' date='2024-10-19' start='2024-10-19T04:00:00+02:00' end='2024-10-20T03:59:00+02:00'>
+        <room name='Gro&#223;er Saal' guid='647ed754-8401-4baf-86d8-6259c5579709'>
+            <event guid='b566ecb5-f572-5997-9bae-03fb845c23a8' id='58222' code='EUQJVQ'>
+                <room>Gro&#223;er Saal</room>
+                <title>Podlove Podcast Publisher</title>
+                <subtitle></subtitle>
+                <type>Vortrag (lang)</type>
+                <date>2024-10-19T10:00:00+02:00</date>
+                <start>10:00</start>
+                <duration>01:00</duration>
+                <abstract>Der Publisher ist Open Source Software zum Ver&#246;ffentlichen von Podcasts. Wir schauen auf den aktuellen Stand und blicken auf die letzten Jahre Entwicklung zur&#252;ck.</abstract>
+                <slug>subscribe11-58222-podlove-podcast-publisher</slug>
+                <track>Vortr&#228;ge</track>
+                <logo>/media/subscribe11/submissions/EUQJVQ/podlove-publisher_csiq4VV.png</logo>
+                <persons>
+                    <person id='9645'>Eric Teubert</person>
+                </persons>
+                <language>en</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://pretalx.c3voc.de/subscribe11/talk/EUQJVQ/</url>
+                <feedback_url>https://pretalx.c3voc.de/subscribe11/talk/EUQJVQ/feedback/</feedback_url>
+            </event>
+            <event guid='af0118b1-1ca9-55f6-be66-d512d6f3a6e1' id='58214' code='9LXHPD'>
+                <room>Gro&#223;er Saal</room>
+                <title>Podlove Web Player</title>
+                <subtitle></subtitle>
+                <type>Vortrag</type>
+                <date>2024-10-19T11:10:00+02:00</date>
+                <start>11:10</start>
+                <duration>00:30</duration>
+                <abstract>Der Podlove Web Player ist ein Open Source Podcast Player f&#252;r das Web der seit 2012 weiterentwickelt wird. Der featurereiche Player unterst&#252;tzt viele Podcast Metadaten und kommt an zahlreichen Orten der Medienlandschaft zum Einsatz.</abstract>
+                <slug>subscribe11-58214-podlove-web-player</slug>
+                <track>Vortr&#228;ge</track>
+                <logo>/media/subscribe11/submissions/9LXHPD/podlove-player-icon_dv9Ukb8.svg</logo>
+                <persons>
+                    <person id='9616'>Tim Pritlove</person><person id='9645'>Eric Teubert</person>
+                </persons>
+                <language>de</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://pretalx.c3voc.de/subscribe11/talk/9LXHPD/</url>
+                <feedback_url>https://pretalx.c3voc.de/subscribe11/talk/9LXHPD/feedback/</feedback_url>
+            </event>
+            <event guid='b623ab5a-34aa-5b40-b075-6dd50b56910c' id='58212' code='VNPF3M'>
+                <room>Gro&#223;er Saal</room>
+                <title>Zwischen den Codezeilen - die Ultraschall Keynote</title>
+                <subtitle></subtitle>
+                <type>Vortrag</type>
+                <date>2024-10-19T11:50:00+02:00</date>
+                <start>11:50</start>
+                <duration>00:30</duration>
+                <abstract>Unser Vortrag stellt die Features der 5.1 Release vor und skizziert die gr&#246;&#223;eren Entwicklungslinien  der kommenden 6er Release.</abstract>
+                <slug>subscribe11-58212-zwischen-den-codezeilen-die-ultraschall-keynote</slug>
+                <track>Vortr&#228;ge</track>
+                
+                <persons>
+                    <person id='9637'>Joram Schwartzmann</person>
+                </persons>
+                <language>de</language>
+                <description>Ultraschall ist ein Open-Source-Projekt, das seit fast 11 Jahren auf der Digital Audio Workstation (DAW) REAPER aufbaut und speziell f&#252;r die Bed&#252;rfnisse von Podcastern entwickelt wurde. W&#228;hrend viele DAWs haupts&#228;chlich f&#252;r die Musikproduktion konzipiert sind, bietet Ultraschall eine angepasste Benutzeroberfl&#228;che und Funktionen, die den gesamten Prozess des Podcastings vereinfachen.
+
+Tausende Produzent:innen von Podcast nutzen seit 2021 die stabile 5er Version. Wir haben wieder dutzende Optimierungen und einige spannende neue Features f&#252;r die neue 5.1 zusammengebunden. Die Keynote zeigt aber auch, woran wir l&#228;ngerfristig arbeiten - neue Technologien er&#246;ffnen uns hier v&#246;llig neue M&#246;glichkeiten.
+
+Und garantiert ist keine Blockchain dabei, versprochen!</description>
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://pretalx.c3voc.de/subscribe11/talk/VNPF3M/</url>
+                <feedback_url>https://pretalx.c3voc.de/subscribe11/talk/VNPF3M/feedback/</feedback_url>
+            </event>
+            <event guid='75756505-9884-50e0-8ccb-176deb21b28d' id='58218' code='VL7KAG'>
+                <room>Gro&#223;er Saal</room>
+                <title>&quot;Wie lernt eine Maschine?&quot; - KI Audio mit Auphonic</title>
+                <subtitle></subtitle>
+                <type>Vortrag</type>
+                <date>2024-10-19T12:30:00+02:00</date>
+                <start>12:30</start>
+                <duration>00:30</duration>
+                <abstract>Die digitale Welt entwickelt sich rasant weiter. Es gibt mittlerweile innovative L&#246;sungen f&#252;r Probleme, die es vor einiger Zeit noch gar nicht gab. Doch sogar mit immer intelligenteren Tools zeigt sich, dass es kein universelles Allheilmittel gibt &#8211; keine &quot;One-Size-fits-all&quot;-L&#246;sung f&#252;r die Audiopostproduktion.</abstract>
+                <slug>subscribe11-58218-wie-lernt-eine-maschine-ki-audio-mit-auphonic</slug>
+                <track>Vortr&#228;ge</track>
+                <logo>/media/subscribe11/submissions/VL7KAG/auphonic-logo-full-quadratic_1440x1440_X9vu3pf.png</logo>
+                <persons>
+                    <person id='9642'>Christoph Grasser</person><person id='9644'>Georg Holzmann</person>
+                </persons>
+                <language>de</language>
+                <description>Bei Auphonic stehen wir t&#228;glich vor der Herausforderung automatisierte L&#246;sungen f&#252;r einzigartige Audio-Probleme zu finden. Hier zeigen wir euch unsere L&#246;sungen sowie offene Fragen und Probleme, mit denen wir konfrontiert sind.
+
+Wir werden verschiedene Anwendungsf&#228;lle pr&#228;sentieren, zeigen wie unsere KI-Tools optimal genutzt werden k&#246;nnen, was bei der Entwicklung und dem Training von Modellen zu beachten ist und welche Prinzipien f&#252;r unterschiedliche Kontexte wie Musik, Sprache, Atmosph&#228;re und Soundeffekte wichtig sind.
+
+Wir zeigen euch einen kleinen Abriss &#252;ber die Geschichte der Audio Postproduktion, wann und wo Auphonic entstanden ist, was wir gerade machen und wie ihr unsere Tools optimal nutzen k&#246;nnt.
+
+Bringt gerne alle eure Fragen mit!</description>
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://pretalx.c3voc.de/subscribe11/talk/VL7KAG/</url>
+                <feedback_url>https://pretalx.c3voc.de/subscribe11/talk/VL7KAG/feedback/</feedback_url>
+            </event>
+            <event guid='5931b67b-5351-5230-8909-303e9e5c27b6' id='58224' code='JFKN8K'>
+                <room>Gro&#223;er Saal</room>
+                <title>Podcast Hosting mit Podigee: Wer sind die und was machen die da?</title>
+                <subtitle></subtitle>
+                <type>Vortrag</type>
+                <date>2024-10-19T14:00:00+02:00</date>
+                <start>14:00</start>
+                <duration>00:30</duration>
+                <abstract>Wir zeigen euch warum man ein Podcast Hosting braucht und warum Podigee vielleicht genau das richtige f&#252;r euch sein k&#246;nnte.</abstract>
+                <slug>subscribe11-58224-podcast-hosting-mit-podigee-wer-sind-die-und-was-machen-die-da</slug>
+                <track>Vortr&#228;ge</track>
+                <logo>/media/subscribe11/submissions/JFKN8K/podigee-press_wVMMfCb.png</logo>
+                <persons>
+                    <person id='9648'>Ben Zimmer</person>
+                </persons>
+                <language>en</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://pretalx.c3voc.de/subscribe11/talk/JFKN8K/</url>
+                <feedback_url>https://pretalx.c3voc.de/subscribe11/talk/JFKN8K/feedback/</feedback_url>
+            </event>
+            <event guid='36415fb5-9b81-5040-9a35-f4372cda599a' id='58225' code='S7H98Y'>
+                <room>Gro&#223;er Saal</room>
+                <title>Podcast als Idee oder Unternehmen</title>
+                <subtitle></subtitle>
+                <type>Gespr&#228;ch</type>
+                <date>2024-10-19T14:45:00+02:00</date>
+                <start>14:45</start>
+                <duration>00:45</duration>
+                <abstract>Stefan Schulz macht Podcast aus einer Hand, Katrin R&#246;nicke macht Podcasts als Unternehmen. Wir reden dar&#252;ber, wo Ideen herkommen und wie man sie sich nicht austreiben l&#228;sst.</abstract>
+                <slug>subscribe11-58225-podcast-als-idee-oder-unternehmen</slug>
+                <track>Vortr&#228;ge</track>
+                
+                <persons>
+                    <person id='9650'>Stefan Schulz</person><person id='9657'>Katrin R&#246;nicke</person>
+                </persons>
+                <language>de</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://pretalx.c3voc.de/subscribe11/talk/S7H98Y/</url>
+                <feedback_url>https://pretalx.c3voc.de/subscribe11/talk/S7H98Y/feedback/</feedback_url>
+            </event>
+            <event guid='6224629b-4411-5a79-9d78-d4720aab13cc' id='58226' code='CFGGP9'>
+                <room>Gro&#223;er Saal</room>
+                <title>Mein Podcast ist erfolgreich - Herausforderungen mit Wordpress und dem Publisher</title>
+                <subtitle></subtitle>
+                <type>Vortrag</type>
+                <date>2024-10-19T16:00:00+02:00</date>
+                <start>16:00</start>
+                <duration>00:30</duration>
+                <abstract>Dein kleiner Hobbypodcast wird erfolgreicher, doch mit mehr H&#246;rern kommen die Herausforderungen. In dieser Session zeige ich dir welche Stolpersteine dich erwarten, wenn du f&#252;r deinen Podcast den Podlove Publisher benutzt. Au&#223;erdem erwarten dich kleine technische Hilfestellungen, was du tun kannst um deinen Podcast weiterhin mit dem Podlove Publisher zu verteilen und nicht sofort zu einem kommerziellen Anbieter wechseln musst.</abstract>
+                <slug>subscribe11-58226-mein-podcast-ist-erfolgreich-herausforderungen-mit-wordpress-und-dem-publisher</slug>
+                <track>Vortr&#228;ge</track>
+                
+                <persons>
+                    <person id='9649'>Marcel Stuht</person>
+                </persons>
+                <language>en</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links>
+                    <link href="https://www.marcelstuht.de/files/20241019_subscribe.pdf">Folien</link>
+                </links>
+                <attachments></attachments>
+
+                <url>https://pretalx.c3voc.de/subscribe11/talk/CFGGP9/</url>
+                <feedback_url>https://pretalx.c3voc.de/subscribe11/talk/CFGGP9/feedback/</feedback_url>
+            </event>
+            <event guid='06e8582c-b6e7-547f-8598-cc020198acf5' id='58209' code='FDYZLU'>
+                <room>Gro&#223;er Saal</room>
+                <title>Podstock - Podcast + Festival + Barcamp</title>
+                <subtitle></subtitle>
+                <type>Vortrag</type>
+                <date>2024-10-19T16:45:00+02:00</date>
+                <start>16:45</start>
+                <duration>00:30</duration>
+                <abstract>Was ist das Podstock? Wer organisiert es und wie?</abstract>
+                <slug>subscribe11-58209-podstock-podcast-festival-barcamp</slug>
+                <track>Vortr&#228;ge</track>
+                <logo>/media/subscribe11/submissions/FDYZLU/logo_image.5VheL7GM_TsIVPfR.png</logo>
+                <persons>
+                    <person id='9635'>Kirsten</person><person id='9664'>Sven Gorny</person>
+                </persons>
+                <language>en</language>
+                <description>Das Podstock (Podcast + Festival + Barcamp) ist ein Treffen f&#252;r Podcast-Macher\*innen und -H&#246;rer\*innen, das sich vor allem an eher unabh&#228;ngige Podcasts richtet. Wer m&#246;chte, kann den Podcast oder etwas ganz neues auf die B&#252;hne bringen, aber auch Workshops mit und ohne Podcast-Bezug gibt es jede Menge.
+Ein besonderes Merkmal: Das Podstock ist nicht kommerziell und gewinnorientiert, die Preise bezahlen nur die Unkosten. Es gibt keine Werbepartner und der Schwerpunkt liegt nicht auf dem Business-Aspekt des Podcastens, sondern auf den Menschen und dem Spa&#223;.
+Oder kurz: Podstock ist, was Du draus machst.</description>
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://pretalx.c3voc.de/subscribe11/talk/FDYZLU/</url>
+                <feedback_url>https://pretalx.c3voc.de/subscribe11/talk/FDYZLU/feedback/</feedback_url>
+            </event>
+            <event guid='8a498d47-fa03-546b-8d0c-156c611c98b7' id='58207' code='JLSXQA'>
+                <room>Gro&#223;er Saal</room>
+                <title>Choose Your Own Adventure: 12 Years of Lessons Learned</title>
+                <subtitle></subtitle>
+                <type>Vortrag (lang)</type>
+                <date>2024-10-19T17:30:00+02:00</date>
+                <start>17:30</start>
+                <duration>01:00</duration>
+                <abstract>In diesem Vortrag nimmt der Host Nicolas W&#246;hrl von &#8220;methodisch inkorrekt!&#8221; das Publikum mit auf eine Reise durch 12 Jahre Podcast-Abenteuer. Er erz&#228;hlt, wie aus einem kleinen Projekt ein Podcast mit &#252;ber 300 Episoden, einer treuen Community und  schlie&#223;lich einer GmbH mit zwei ordentlich bezahlten Gesch&#228;ftsf&#252;hrern wurde. Aber: Es geht nicht darum, den einen &#8220;richtigen&#8221; Weg zum Erfolg zu finden &#8211; denn den gibt es nicht!
+
+Stattdessen liefert der Vortrag konkrete Learnings, von H&#246;rergewinnung &#252;ber Themenfindung bis zur Finanzierung. Dabei wird klar: Es gibt nicht die eine Erfolgsformel, sondern viele M&#246;glichkeiten, die eigenen St&#228;rken ins Spiel zu bringen und sich Sicht- und H&#246;rbar zu machen. Wer glaubt, es g&#228;be nur den einen Weg, schadet nur der eigenen Kreativit&#228;t und blockiert das Potenzial, wirklich etwas Einzigartiges zu schaffen.
+
+Also: Werdet mutig, experimentiert, glaubt nicht alles was in diesem Vortrag gesagt wird sondern findet euren eigenen Weg &#8211; denn die besten Geschichten schreibt ihr selbst.</abstract>
+                <slug>subscribe11-58207-choose-your-own-adventure-12-years-of-lessons-learned</slug>
+                <track>Vortr&#228;ge</track>
+                
+                <persons>
+                    <person id='9631'>Nicolas W&#246;hrl</person>
+                </persons>
+                <language>de</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://pretalx.c3voc.de/subscribe11/talk/JLSXQA/</url>
+                <feedback_url>https://pretalx.c3voc.de/subscribe11/talk/JLSXQA/feedback/</feedback_url>
+            </event>
+            <event guid='0f3dd211-68e5-52bd-a95d-e13d40fa43aa' id='58201' code='UWJHKE'>
+                <room>Gro&#223;er Saal</room>
+                <title>Podcast-Design</title>
+                <subtitle></subtitle>
+                <type>Gespr&#228;ch</type>
+                <date>2024-10-19T19:30:00+02:00</date>
+                <start>19:30</start>
+                <duration>01:00</duration>
+                <abstract>Tim Pritlove und Maria Bokelberg im Gespr&#228;ch &#252;ber wie man Podcasts gezielt f&#252;r eine bestimmte Zuschauerschaft zuschneidet, welche Elemente sich von alleine entwickeln m&#252;ssen und wo man einfach mal Gl&#252;ck haben muss.</abstract>
+                <slug>subscribe11-58201-podcast-design</slug>
+                <track>Vortr&#228;ge</track>
+                
+                <persons>
+                    <person id='9616'>Tim Pritlove</person><person id='9647'>Maria Lorenz-Bokelberg</person>
+                </persons>
+                <language>de</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://pretalx.c3voc.de/subscribe11/talk/UWJHKE/</url>
+                <feedback_url>https://pretalx.c3voc.de/subscribe11/talk/UWJHKE/feedback/</feedback_url>
+            </event>
+            <event guid='0937dc5c-a4fa-51f0-83ea-276d24d2e593' id='58190' code='RDLXWN'>
+                <room>Gro&#223;er Saal</room>
+                <title>C3VOC Infrastruktur und Geschichte</title>
+                <subtitle></subtitle>
+                <type>Vortrag</type>
+                <date>2024-10-19T20:30:00+02:00</date>
+                <start>20:30</start>
+                <duration>00:30</duration>
+                <abstract>Das CCC Video Operation Center ist eine Arbeitsgruppe des Chaos Computer Club die bei Chaos(-nahen) Veranstaltungen Vortr&#228;ge &amp; Co. aufzeichnet, live &#252;bertr&#228;gt und ver&#246;ffentlicht &#8211; so auch jede SUBSCRIBE. Das alles mit OpenSource Software auf eigener Hardware &amp; Cloud &#8211; in dieser Form bereits seit dem CCCamp 2011.</abstract>
+                <slug>subscribe11-58190-c3voc-infrastruktur-und-geschichte</slug>
+                <track>Vortr&#228;ge</track>
+                
+                <persons>
+                    <person id='9621'>Andi</person><person id='9622'>Daniel Molkentin</person>
+                </persons>
+                <language>de</language>
+                <description>TBD
+
+= VOC Geschichte
+
+
+* FeM auf Congress seit 2005 = [[https://wiki.fem.tu-ilmenau.de/history/streaming/projekte/c3/22c3/start|22C3]]
+* 2010
+    * Vortragsaufzeichung Easterhegg 2010 (Andi)
+    * ICMP5&#160;http://www.icmp5.de/&#160;Bl&#252;mchenwiese
+      * Workshop/Vortrag von Andi
+      * derpeter und Andi treffen sich
+    * Froscon (meise, derpeter)
+    * derpeter ist auf GPN und holt florolf mit ins Boot
+    * [[https://wiki.fem.tu-ilmenau.de/history/streaming/projekte/c3/27c3/start|27C3]]
+       * Treffen/Workshop FEM+VOC
+       * Tracker 3.0 kommt zum ersten Mal zum Einsatz 
+* 2011
+    * CCCamp 2011
+      * Das erste pysikalische VOC: Ein Schiff-Fracht-Kontainer
+    * [[https://wiki.fem.tu-ilmenau.de/history/streaming/projekte/c3/28c3/start|28C3]]
+      * &quot;dieses jahr sind auch die kollegen aus bonn mit dabei, die theora streaming machen&quot; [https://c3d2.de/news/pentacast-43-28c3.html FEM ab 0h12m17s37]
+* 2012
+    * Froscon: florolf?
+    * [[events:29C3]] [[https://wiki.fem.tu-ilmenau.de/history/streaming/projekte/c3/29c3/start|FeM-Wiki]]
+* 2013
+    * Juli: [[events:sigint13]]
+      * Eigene Hardware!!!
+    * Froscon: andi und florolf
+    * drei kleinere Events leihen sich Hardware aus: MRMCD, TrollCon, hackover
+    * [[events:30C3]]
+      * FeM ist in Form von Atze und Texec st&#228;rker mit eingebunden als davor
+* 2014
+    * Fossgis (Berlin), SOTM EU (Karlsruhe)
+      * Mazdermind kommt mit ins (Kern-)Team
+    * Hack*n*Play, Easterhegg Stuttgart, GPN, FrOSCon, MRMCD, Hackover&#160;
+    * EuroPython Berlin
+      * &quot;f&#252;nfter Raum&quot;
+    * Projektantr&#228;ge K&#246;ln und M&#252;nchen
+    * Framegrabber Verleih:&#160;
+      * Datenspuren Dresden
+      * Nethack Stuttgart-Vaihingen
+    * [[events:31C3]]
+      * AGS
+    * Audio-Podcasts mit Video
+      * Chaosradio
+      * Sendezentrum (31C3, 2x Podlove Podcaster Wochenende, Republica)
+* 2015
+    * Datengarten und andere Vortragsreihen
+    * Easterhegg Braunschweig (AGS)
+    * [[events:cccamp15|CCCamp 2015]]
+    * [[events:32C3]]
+    * FOSSGIS, Podlove Podcaster Workshop, Cryptocon, Chaos Cologne, PyData Berlin, GPN, FrOSCon, MRMCD&#8232;
+&#8230;</description>
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://pretalx.c3voc.de/subscribe11/talk/RDLXWN/</url>
+                <feedback_url>https://pretalx.c3voc.de/subscribe11/talk/RDLXWN/feedback/</feedback_url>
+            </event>
+            
+        </room>
+        <room name='Raum 6' guid='647ed754-8401-4baf-86d8-6259c5579710'>
+            <event guid='0d206d64-15af-5937-b490-f5d514c87ba4' id='58244' code='AVC9LL'>
+                <room>Raum 6</room>
+                <title>How to SUBSCRIBE</title>
+                <subtitle></subtitle>
+                <type>Sonstiges</type>
+                <date>2024-10-19T09:30:00+02:00</date>
+                <start>09:30</start>
+                <duration>00:30</duration>
+                <abstract>Die Einf&#252;hrungsveranstaltung f&#252;r alle Subscribe-Newbies</abstract>
+                <slug>subscribe11-58244-how-to-subscribe</slug>
+                <track>Meta</track>
+                
+                <persons>
+                    <person id='9651'>J&#246;rn</person><person id='9661'>Orga</person>
+                </persons>
+                <language>de</language>
+                <description>F&#252;r alle die wissen wollen, wie die Subscribe funktioniert und wie sie das Beste aus der Veranstaltung heraus holen k&#246;nnen.</description>
+                <recording>
+                    <license></license>
+                    <optout>true</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://pretalx.c3voc.de/subscribe11/talk/AVC9LL/</url>
+                <feedback_url>https://pretalx.c3voc.de/subscribe11/talk/AVC9LL/feedback/</feedback_url>
+            </event>
+            <event guid='f2fd1db3-b9a6-5900-87ac-9302ebe178d7' id='58230' code='JQNQLP'>
+                <room>Raum 6</room>
+                <title>Filmpodcasts Get Together/ Austauschrunde</title>
+                <subtitle></subtitle>
+                <type>Workshop</type>
+                <date>2024-10-19T10:45:00+02:00</date>
+                <start>10:45</start>
+                <duration>00:45</duration>
+                <abstract>Ein Austausch f&#252;r Machende von Filmpodcasts und interessierten</abstract>
+                <slug>subscribe11-58230-filmpodcasts-get-together-austauschrunde</slug>
+                <track>Barcamp</track>
+                
+                <persons>
+                    <person id='9654'>Eric</person>
+                </persons>
+                <language>en</language>
+                <description>Wir schauen gerne Filme, und wir reden gerne in Podcasts &#252;ber Filme. Und die Subscribe bietet eine M&#246;glichkeit f&#252;r und mal zusammenzukommen und uns auszutauschen. Wie geht ihr an euren Filmpodcast heran. Was ist wichtig, welche Formate gibt es, in welche Richtungen k&#246;nnen Filmpodcasts sich weiter entwickeln?
+Ich m&#246;chte gerne diesen Austausch anregen.</description>
+                <recording>
+                    <license></license>
+                    <optout>true</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://pretalx.c3voc.de/subscribe11/talk/JQNQLP/</url>
+                <feedback_url>https://pretalx.c3voc.de/subscribe11/talk/JQNQLP/feedback/</feedback_url>
+            </event>
+            <event guid='d0ad7beb-3d2b-5b0c-b02f-3588acc9ee43' id='58217' code='ZNQSQL'>
+                <room>Raum 6</room>
+                <title>Puerto Patida und das Leben am Limit der Soundspuren</title>
+                <subtitle></subtitle>
+                <type>Workshop</type>
+                <date>2024-10-19T12:20:00+02:00</date>
+                <start>12:20</start>
+                <duration>00:40</duration>
+                <abstract>Je 10 Teammitglieder, 3 iPads, 12 Tonspuren, 3000 Einspieler. Seit etwa 10 Jahren machen wir aufw&#228;ndige Produktionen und lieben es. 2016 wurde Puerto Patida f&#252;r den Grimme Online Award nominiert, seitdem ist viel passiert.</abstract>
+                <slug>subscribe11-58217-puerto-patida-und-das-leben-am-limit-der-soundspuren</slug>
+                <track>Barcamp</track>
+                <logo>/media/subscribe11/submissions/ZNQSQL/Subscribe11-PuertoPatidaerfahrung.001_beZ144o.jpg</logo>
+                <persons>
+                    <person id='9641'>Johannes Wolf</person>
+                </persons>
+                <language>de</language>
+                <description>Wir sprechen &#252;ber die Learnings aus jahrelanger Erfahrung und Entwicklung von Podcastformaten.
+
+Folgende Fragen stellen sich:
+Was lernten wir aus Filmproduktionen? 
+Was zeigt die Erfahrung? 
+Wie wird das finanziert?
+Datenaustausch und Hosting von vier Formaten.
+M&#246;gliche Probleme beim Wechsel von Feeds.
+Selbst entwickeltes Chat-Tool f&#252;r Showformate.
+Bis hin zur wechselnden Community-Betreuung.
+Und was lernen wir daraus f&#252;r neue Formate?</description>
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments>
+                    <attachment href="https://pretalx.c3voc.de/media/subscribe11/submissions/ZNQSQL/resources/Subscribe11-PuertoPatidaerfahrung_V4_komprimier_tJ5IS7D.pdf">Pr&#228;sentationsfolien</attachment>
+                </attachments>
+
+                <url>https://pretalx.c3voc.de/subscribe11/talk/ZNQSQL/</url>
+                <feedback_url>https://pretalx.c3voc.de/subscribe11/talk/ZNQSQL/feedback/</feedback_url>
+            </event>
+            <event guid='6ce4f24d-98da-5e0b-8c65-4e8787233e35' id='58204' code='98M7YB'>
+                <room>Raum 6</room>
+                <title>Gespr&#228;chspodcast: G&#228;steanfrage und Gespr&#228;chsf&#252;hrung</title>
+                <subtitle></subtitle>
+                <type>Workshop</type>
+                <date>2024-10-19T14:00:00+02:00</date>
+                <start>14:00</start>
+                <duration>00:45</duration>
+                <abstract>Du startest oder betreibst einen Gespr&#228;chspodcast zu einem bestimmten Thema? Du m&#246;chtest prominente G&#228;ste/vielbesch&#228;ftigte Expert*innen f&#252;r Deinen Podcast gewinnen und wei&#223;t nicht genau, wie Du das anstellen sollst? Du willst l&#228;ngere Gespr&#228;che f&#252;hren und bist Dir unsicher, wie Du die Gespr&#228;che strukturieren willst und wie stark Du Dich &#252;berhaupt vorbereiten sollst?
+
+Ich zeige Dir, wie Du E-Mails so formulierst, dass die Chancen f&#252;r eine positive Antwort steigen und wie Du Dein Gespr&#228;ch so vorbereitest, dass Du spontan sein kannst und Dich dennoch nicht verlierst. Bringe gerne Beispiele f&#252;r eine Person mit, die Du zu einem bestimmten Thema anfragen m&#246;chtest und dann entwickeln wir gemeinsam eine Anfrage und eine Gespr&#228;chsstruktur.</abstract>
+                <slug>subscribe11-58204-gesprachspodcast-gasteanfrage-und-gesprachsfuhrung</slug>
+                <track>Barcamp</track>
+                <logo>/media/subscribe11/submissions/98M7YB/PromoCard_2_n5MgQ8w.png</logo>
+                <persons>
+                    <person id='9629'>Kathrin Fischer</person>
+                </persons>
+                <language>de</language>
+                <description>Mein Hintergrund:
+Ich habe nach einem Volontariat 12 Jahre beim Hessischen Rundfunk gearbeitet, &#252;berwiegend als Redakteurin und Moderatorin, u.a. f&#252;r die monothematische Politsendung &quot;Der Tag&quot;. Von 2012 bis 2024 war ich Pressesprecherin der Europa-Universit&#228;t Flensburg. Seit zwei Jahren hoste ich den Podcast &quot;Ersch&#246;pfung statt Gelassenheit - warum Achtsamkeit die falsche Antwort auf so ziemlich jede Frage ist&quot;. 
+Seit Juli 2024 arbeite ich freiberuflich als Podcasterin, Autorin und Moderatorin.
+
+Von Beginn meines beruflichen Daseins an musste ich Menschen darum bitten, bei irgendetwas mitzumachen: Ein Interview geben, f&#252;r einen Beitrag zur Verf&#252;gung stehen,  als K&#252;nstler*in auftreten, eine Kooperation eingehen etc. Meine Erfolgsquote ist recht hoch - ich erkl&#228;re mir das mit den sorgf&#228;ltig aufgesetzten, transparenten, informativen und fokussierten Anfragen, die ich versende. 
+
+Mein Podcast besteht aus einem Gespr&#228;ch von bis zu 2 Stunden - schon bei HR2/Kultur habe ich am liebsten l&#228;ngere Gespr&#228;che gef&#252;hrt. Ich habe viele Fortbildungen zu Gespr&#228;chsf&#252;hrung besucht und glaube mittlerweile, dass gute Vorbereitung, aufmerksames Zuh&#246;ren, die Bereitschaft, sich selbst zu zeigen und die F&#228;higkeit, sich mittels einer klaren Fragestellung auch auf un&#252;bersichtlichem Gel&#228;nde zurechtzufinden, unabdingbare Voraussetzungen f&#252;r ein gelungenes Gespr&#228;ch sind.</description>
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments>
+                    <attachment href="https://pretalx.c3voc.de/media/subscribe11/submissions/98M7YB/resources/Subsribe_Workshop_Anfrage_und_Gespr%C3%A4chsf%C3%BChrung_C7PR6BN.docx">Leitfaden zur Gespr&#228;chsanfrage und Gespr&#228;chsf&#252;hrung</attachment>
+                </attachments>
+
+                <url>https://pretalx.c3voc.de/subscribe11/talk/98M7YB/</url>
+                <feedback_url>https://pretalx.c3voc.de/subscribe11/talk/98M7YB/feedback/</feedback_url>
+            </event>
+            <event guid='fb471ea2-6d2a-55ca-8eef-555d039b90fc' id='58234' code='EX999T'>
+                <room>Raum 6</room>
+                <title>Also ich h&#228;tte es ja lieber statisch: Alternativen zu Publisher, Podigee &amp; Co</title>
+                <subtitle></subtitle>
+                <type>Workshop</type>
+                <date>2024-10-19T15:00:00+02:00</date>
+                <start>15:00</start>
+                <duration>00:45</duration>
+                <abstract>Wir tauschen uns in diesem Workshop dar&#252;ber aus, wie man Podcasts auch ohne komplexe serverseitige Software ver&#246;ffentlichen kann und ob man das tun sollte.
+
+Seit 2018 ver&#246;ffentliche ich den Podcast [7 Gute Gr&#252;nde](https://www.7gutegruende.de/) mit dem statischen Webseitengenerator [HUGO](https://gohugo.io/) und habe einige Erfahrungen gesammelt. Lasst uns &#252;ber Vorteile, Nachteile und Alternativen sprechen.</abstract>
+                <slug>subscribe11-58234-also-ich-hatte-es-ja-lieber-statisch-alternativen-zu-publisher-podigee-co</slug>
+                <track>Barcamp</track>
+                
+                <persons>
+                    <person id='9656'>Martin Krumsdorf</person>
+                </persons>
+                <language>de</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://pretalx.c3voc.de/subscribe11/talk/EX999T/</url>
+                <feedback_url>https://pretalx.c3voc.de/subscribe11/talk/EX999T/feedback/</feedback_url>
+            </event>
+            <event guid='70d081dd-5a23-52a2-a171-8963b4eada6e' id='58206' code='8WP7NS'>
+                <room>Raum 6</room>
+                <title>RiffReporter: Journalismus neu gedacht</title>
+                <subtitle></subtitle>
+                <type>Workshop</type>
+                <date>2024-10-19T16:00:00+02:00</date>
+                <start>16:00</start>
+                <duration>00:45</duration>
+                <abstract>Die RiffReporter, eine 2017 gegr&#252;ndete Genossenschaft von &#252;ber hundert Journalist*innen, bieten eine L&#246;sung f&#252;r die Krise im Journalismus. Sie recherchieren tiefgehend zu Themen wie Weltgeschehen, Umwelt und Technik. Seit Ende 2023 moderieren Karl Urban und Marcus Anh&#228;user den RiffPodcast.</abstract>
+                <slug>subscribe11-58206-riffreporter-journalismus-neu-gedacht</slug>
+                <track>Barcamp</track>
+                <logo>/media/subscribe11/submissions/8WP7NS/Riffreporter_Podcast_Coverfinal_hytt43H.jpg</logo>
+                <persons>
+                    <person id='9632'>Marcus Anh&#228;user</person>
+                </persons>
+                <language>de</language>
+                <description>Journalismus ist gilt als vierte Gewalt und wichtiger Pfeiler der Demokratie. Und der schwankt: Medienh&#228;user sparen, Lokalenmedien verschwinden, &#246;ffentlich-rechtliche Medien werden politisch in Frage gestellt. Dabei ist l&#228;ngst klar: Regionen, in denen die Berichterstattung zur&#252;ckgeht, haben Lobbyismus und extremistische Kr&#228;fte ein leichtes Spiel.
+
+Die RiffReporter bieten eine Antwort auf diese Krise: In der 2017 gegr&#252;ndeten Genossenschaft haben sich &#252;ber hundert Journalist&#239;nnen zusammengeschlossen. Sie recherchieren und schreiben zu aktuellen Themen: dem Weltgeschehen, Umwelt, Klima oder Technik. Es sind viele Recherchen dabei, die aktuelle Themen in gro&#223;er Tiefe ausleuchten. Auch mehrere Podcasts erscheinen im Angebot der RiffReporter (RiffReporter Podcast, AstroGeo, &#220;ber Geschichte, Flie&#223;ende Wasser).
+
+Karl Urban und Marcus Anh&#228;user sind seit Ende 2023 die Hosts des RiffPodcasts (https://www.riffreporter.de/de/riffreporter-podcast). Sie stellen euch Genossenschaft und Podcast vor und m&#246;chten mit euch dar&#252;ber sprechen, wie ihr zum genossenschaftlichen Journalismus steht.</description>
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://pretalx.c3voc.de/subscribe11/talk/8WP7NS/</url>
+                <feedback_url>https://pretalx.c3voc.de/subscribe11/talk/8WP7NS/feedback/</feedback_url>
+            </event>
+            <event guid='49639230-3a2c-5f56-859c-43e4555573d4' id='58235' code='YMNPXJ'>
+                <room>Raum 6</room>
+                <title>Podcasting im Bildungsbereich - Erfahrungsaustausch</title>
+                <subtitle></subtitle>
+                <type>Workshop</type>
+                <date>2024-10-19T17:00:00+02:00</date>
+                <start>17:00</start>
+                <duration>00:45</duration>
+                <abstract>Erfahrungsaustauch &#252;ber die Verwendung von Podcasts im Bildungsbereich, besonders in der Schule</abstract>
+                <slug>subscribe11-58235-podcasting-im-bildungsbereich-erfahrungsaustausch</slug>
+                <track>Barcamp</track>
+                
+                <persons>
+                    <person id='9625'>Thomas Brandt</person>
+                </persons>
+                <language>en</language>
+                <description>Wir wollen &#252;ber Technik, Didaktik und Methodik sprechen. Dabei auch etwas herausfinden, was Podcasting in der Schule besonders macht, und vor allem, wie wir nicht in die Fallen von Bildungslogiken tappen.</description>
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://pretalx.c3voc.de/subscribe11/talk/YMNPXJ/</url>
+                <feedback_url>https://pretalx.c3voc.de/subscribe11/talk/YMNPXJ/feedback/</feedback_url>
+            </event>
+            <event guid='25756f7f-0b63-527f-bc0e-1e95124249d3' id='58236' code='LJLPSH'>
+                <room>Raum 6</room>
+                <title>Wisskomm liebt Podcasts: 10 Jahre wissenschaftspodcasts.de</title>
+                <subtitle></subtitle>
+                <type>Workshop</type>
+                <date>2024-10-19T19:30:00+02:00</date>
+                <start>19:30</start>
+                <duration>00:45</duration>
+                <abstract>L&#228;sst man die letzten paar Jahre der Podcast-Entwicklung Revue passieren, kommt man an der Rolle der Wissenschaftspodcasts kaum vorbei: Sie waren von Anfang an da, z&#228;hlten immer mit zu den beliebtesten Formaten, quasi Liebe auf den ersten Stream. Diese Ausgangslage f&#252;hrte auch zur Gr&#252;ndung von wissenschaftspodcasts.de, ein gro&#223;es Angebot mit dutzenden Podcasts aus dem Wissen(schaft)sbereich, die sich H&#246;rer:innen in einem &#8222;Warenkorb&#8220; zusammenstellen k&#246;nnen. Zudem findet schon seit 2013 j&#228;hrlich das Treffen der Wissenschaftspodcaster:innen, GanzOhr, statt.
+Auf der Plattform wissenschaftspodcasts.de haben sich im letzten Jahrzehnt rund 360 Podcasts aus dem Wissen- und Wissenschaftsbereich versammelt. Alle diese Podcasts haben eine Kuration durchlaufen, die von einem insgesamt bis zu 10-k&#246;pfigen Redaktionsteam gestemmt wird. Neben der inhaltlichen Seriosit&#228;t spielt auch die Form der Zug&#228;nglichkeit eine wichtige Rolle: Nur Angebote mit offen zug&#228;nglichem RSS-Feed k&#246;nnen f&#252;r die Aufnahme in das Projekt in Erw&#228;gung gezogen werden. 
+In der Wissenschaftskommunikation sind Podcasts inzwischen ein etabliertes Kommunikationsmedium, gerade auf institutioneller Ebene geradezu Standard geworden. Nicht zuf&#228;llig waren Podcasts und Wisskomm rasch ein beliebtes Team. In diesem Workshop wollen wir daher nicht nur der Frage nachgehen, was Podcasts f&#252;r die Wissenschaft &#8222;getan&#8220; haben, sondern auch wie das Format zur&#252;ckwirkt: Wie hat das kreative, offene Format der Podcasts den Blick auf gelungene Wissenschaftskommunikation ver&#228;ndert? Welche Rolle haben Wissenschaftler:innen durch dieses neue Sprachrohr in der Gesellschaft erlangen k&#246;nnen?
+In diesem Workshop wollen wir einen Blick hinter die Kulissen dieses Projekts gew&#228;hren und von unseren Erfahrungen mit jahrelanger Kuration erz&#228;hlen. Was funktioniert gut, woran sind wir vielleicht auch gescheitert &#8211; und wie kann bzw. soll es weitergehen? Der Workshop soll Raum f&#252;r Austausch f&#252;r Wissen(schaft)spodcaster:innen und nat&#252;rlich auch H&#246;rer:innen bieten.</abstract>
+                <slug>subscribe11-58236-wisskomm-liebt-podcasts-10-jahre-wissenschaftspodcasts-de</slug>
+                <track>Barcamp</track>
+                <logo>/media/subscribe11/submissions/LJLPSH/wisspod_YcvIif8.jpg</logo>
+                <persons>
+                    <person id='9658'>Melanie Bartos</person><person id='9659'>Bernd Rupp</person>
+                </persons>
+                <language>en</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://pretalx.c3voc.de/subscribe11/talk/LJLPSH/</url>
+                <feedback_url>https://pretalx.c3voc.de/subscribe11/talk/LJLPSH/feedback/</feedback_url>
+            </event>
+            <event guid='91dd2532-46a6-5479-9364-192878664f69' id='58208' code='WYJSFN'>
+                <room>Raum 6</room>
+                <title>Podcastpat:innen-Meetup</title>
+                <subtitle></subtitle>
+                <type>Sonstiges</type>
+                <date>2024-10-19T20:30:00+02:00</date>
+                <start>20:30</start>
+                <duration>00:30</duration>
+                <abstract>Gibt es die Podcastpat:innen noch? Wie organisieren wir uns k&#252;nftig? Wie bringen wir unsere PS auf die Stra&#223;e? Das sind die drei Kernfragen, die ich in lockerer Runde diskutieren m&#246;chte.</abstract>
+                <slug>subscribe11-58208-podcastpat-innen-meetup</slug>
+                <track></track>
+                
+                <persons>
+                    <person id='9651'>J&#246;rn</person>
+                </persons>
+                <language>de</language>
+                <description>Die Podcastpat:innen waren mal sehr aktiv darin, neue Podcastende herzlich in der Community willkommen zu hei&#223;en, H&#252;rden abzubauen und Starthilfe anzubieten. Mit der langen Pause bei Treffen der Sendegate-Community ist das Projekt scheinbar eingeschlafen. Ich frage mich: Werden Podcastpat:innen in 2024 &#252;berhaupt noch gebraucht? Wer sieht sich den noch als Podcastpat:in? Wie wollen wir uns in Zukunft organisieren?</description>
+                <recording>
+                    <license></license>
+                    <optout>true</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://pretalx.c3voc.de/subscribe11/talk/WYJSFN/</url>
+                <feedback_url>https://pretalx.c3voc.de/subscribe11/talk/WYJSFN/feedback/</feedback_url>
+            </event>
+            
+        </room>
+        <room name='Raum 4' guid='7f7b255f-76fe-5eea-968c-b0e23baa4dc7'>
+            <event guid='9e827520-aa42-5fc5-a531-b880dd953a00' id='58239' code='NT9NAN'>
+                <room>Raum 4</room>
+                <title>Podcasting und Medienkompetenz: Train-the-Trainer-Selbsthilfegruppe</title>
+                <subtitle></subtitle>
+                <type>Workshop</type>
+                <date>2024-10-19T10:45:00+02:00</date>
+                <start>10:45</start>
+                <duration>00:45</duration>
+                <abstract>Von der &#8222;Podcast-Masterclass&#8220; bis zu &#8222;Podcast-Profi in sieben Tagen&#8220;: Das Angebot an Workshops und Fortbildungen zu Podcasts ist inzwischen nicht nur fast un&#252;berschaubar gro&#223;, auch die Anbieter haben eine geradezu abenteuerliche Vielfalt erreicht. Viele der Workshops sind kostspielig und haben h&#228;ufig einen Fokus auf Kommerzialit&#228;t auf verschiedenen Ebenen. 
+Podcasts nehmen nun einen fixen Platz in der Medienlandschaft ein, insofern geht es in der Vermittlung der Kompetenzen l&#228;ngst nicht mehr nur um technisches K&#246;nnen, sondern um die Sensibilisierung f&#252;r eine Medienform. In der freien Podcast-Landschaft ist die Vermittlung dieser Kompetenzen &#8211; Stichwort Podcastpat:innen &#8211; immer ein zentrales Anliegen gewesen. Aber wie steht es um die Medienkompetenz in dieser Hinsicht insbesondere bei j&#252;ngeren Menschen? Und wie mit einer Generation umgehen, die &#252;ber weite Strecken glaubt, dass Podcasts nur bei dem einen gro&#223;en Streaminganbieter zu h&#246;ren sind?
+Dieser Workshop soll dem Austausch und der Vernetzung f&#252;r jene dienen, die Podcast-Kompetenzen vermitteln &#8211; ist aber auch offen f&#252;r alle, die ihre Erfahrungen mit dem Erlernen dieses Mediums teilen m&#246;chten.</abstract>
+                <slug>subscribe11-58239-podcasting-und-medienkompetenz-train-the-trainer-selbsthilfegruppe</slug>
+                <track>Barcamp</track>
+                
+                <persons>
+                    <person id='9658'>Melanie Bartos</person>
+                </persons>
+                <language>en</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://pretalx.c3voc.de/subscribe11/talk/NT9NAN/</url>
+                <feedback_url>https://pretalx.c3voc.de/subscribe11/talk/NT9NAN/feedback/</feedback_url>
+            </event>
+            <event guid='52de9335-5949-5112-9410-647cd3b5748e' id='58247' code='NYQUVW'>
+                <room>Raum 4</room>
+                <title>Workshop - Mit Podcasts anfangen</title>
+                <subtitle></subtitle>
+                <type>Workshop</type>
+                <date>2024-10-19T11:30:00+02:00</date>
+                <start>11:30</start>
+                <duration>00:45</duration>
+                <abstract>Ich erkl&#228;re kurz, wie man mit Podcasts anfangen kann, was man beachten muss.</abstract>
+                <slug>subscribe11-58247-workshop-mit-podcasts-anfangen</slug>
+                <track>Barcamp</track>
+                
+                <persons>
+                    <person id='9625'>Thomas Brandt</person>
+                </persons>
+                <language>de</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://pretalx.c3voc.de/subscribe11/talk/NYQUVW/</url>
+                <feedback_url>https://pretalx.c3voc.de/subscribe11/talk/NYQUVW/feedback/</feedback_url>
+            </event>
+            <event guid='b63795d0-98e3-53c2-af48-0c0cc8e099d8' id='58249' code='PCCWDW'>
+                <room>Raum 4</room>
+                <title>Twitch f&#252;r Podcastende</title>
+                <subtitle></subtitle>
+                <type>Workshop</type>
+                <date>2024-10-19T12:20:00+02:00</date>
+                <start>12:20</start>
+                <duration>00:40</duration>
+                <abstract>Erfahrungsbericht und Austauschrunde zu Twitch f&#252;r Podcastende. Wir erz&#228;hlen unsere Story, erz&#228;hlen aber auch was zu Twitch features, Community und unserer Technik.
+
+Wir sind #WWSIV (Wo wir sind ist vorne.), Frontend-Podcast und Streamen seit mehreren Jahren parallel zum Podcast auf https://twitch.tv/wowirsindistvorne_dev</abstract>
+                <slug>subscribe11-58249-twitch-fur-podcastende</slug>
+                <track>Barcamp</track>
+                
+                <persons>
+                    <person id='9666'>Moritz Giessmann</person>
+                </persons>
+                <language>de</language>
+                <description>Erfahrungsbericht und Austauschrunde zu Twitch f&#252;r Podcastende. Wir erz&#228;hlen unsere Story, erz&#228;hlen aber auch was zu Twitch features, Community und unserer Technik.
+
+Wir sind #WWSIV (Wo wir sind ist vorne.), Frontend-Podcast und Streamen seit mehreren Jahren parallel zum Podcast auf https://twitch.tv/wowirsindistvorne_dev</description>
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://pretalx.c3voc.de/subscribe11/talk/PCCWDW/</url>
+                <feedback_url>https://pretalx.c3voc.de/subscribe11/talk/PCCWDW/feedback/</feedback_url>
+            </event>
+            <event guid='ca0397d5-f165-5722-a7ce-94b16005a08f' id='58213' code='RDQHDT'>
+                <room>Raum 4</room>
+                <title>Podlove Publisher RestAPI</title>
+                <subtitle></subtitle>
+                <type>Workshop</type>
+                <date>2024-10-19T14:00:00+02:00</date>
+                <start>14:00</start>
+                <duration>00:45</duration>
+                <abstract>In dem Workshop m&#246;chte ich die Automatisierungsm&#246;glichkeiten des Podlove Publishers vorstellen. F&#252;r die Automatisierung wird die RestAPI des Publishers verwendet.</abstract>
+                <slug>subscribe11-58213-podlove-publisher-restapi</slug>
+                <track>Barcamp</track>
+                
+                <persons>
+                    <person id='9638'>Dirk</person>
+                </persons>
+                <language>en</language>
+                <description>Im Workshop sollen die folgenden Punkte besprochen werden, WordPress Applications Password, Podlove Pubisher Rest API Dokumentation, Testm&#246;glichkeiten mit Postman und Beispiele. Eure W&#252;nsche und Anregungen sind willkommen.</description>
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://pretalx.c3voc.de/subscribe11/talk/RDQHDT/</url>
+                <feedback_url>https://pretalx.c3voc.de/subscribe11/talk/RDQHDT/feedback/</feedback_url>
+            </event>
+            <event guid='c0778846-f9ab-5bad-89c9-d8847f1b74c5' id='58219' code='V7DNHX'>
+                <room>Raum 4</room>
+                <title>Automatisiere deine Audio-Produktion mit Auphonic</title>
+                <subtitle></subtitle>
+                <type>Workshop</type>
+                <date>2024-10-19T15:00:00+02:00</date>
+                <start>15:00</start>
+                <duration>00:45</duration>
+                <abstract>Wir zeigen euch den idealen Umgang mit Auphonic - unserer Audio-Software - in einem Hands-On Workshop.
+
+Hier gibt es Tipps, Tricks und Insider Wissen von den Machern von Auphonic.</abstract>
+                <slug>subscribe11-58219-automatisiere-deine-audio-produktion-mit-auphonic</slug>
+                <track>Barcamp</track>
+                <logo>/media/subscribe11/submissions/V7DNHX/auphonic-logo-full-quadratic_1440x1440_ikhzUL8.png</logo>
+                <persons>
+                    <person id='9642'>Christoph Grasser</person><person id='9644'>Georg Holzmann</person>
+                </persons>
+                <language>en</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://pretalx.c3voc.de/subscribe11/talk/V7DNHX/</url>
+                <feedback_url>https://pretalx.c3voc.de/subscribe11/talk/V7DNHX/feedback/</feedback_url>
+            </event>
+            <event guid='80bc0675-cc94-5f0a-bfde-4e18d21a9489' id='58220' code='8MTFPR'>
+                <room>Raum 4</room>
+                <title>Podcasts sichtbar machen &#8211; eine Handreichung</title>
+                <subtitle></subtitle>
+                <type>Workshop</type>
+                <date>2024-10-19T16:00:00+02:00</date>
+                <start>16:00</start>
+                <duration>00:45</duration>
+                <abstract>Die St&#228;rke des Podcasts liegt in der Rezeption des H&#246;rens &#8211; wir sind in der Lage zeitunabh&#228;ngig und parallel dem Medium zu anderen T&#228;tigkeiten zu folgen. Doch wie machen wir die H&#246;rerschaft auf unseren Podcast aufmerksam? Welche Kan&#228;le lohnen sich zu bespielen, was machen wir da und wie pr&#228;sentieren wir uns visuell? Antworten auf diese Fragen n&#228;hern wir uns in diesem Workshop.</abstract>
+                <slug>subscribe11-58220-podcasts-sichtbar-machen-eine-handreichung</slug>
+                <track>Barcamp</track>
+                <logo>/media/subscribe11/submissions/8MTFPR/Vortrag_Cover_Sichtbar_Z2SacXz.jpg</logo>
+                <persons>
+                    <person id='9643'>Sven Sedivy</person>
+                </persons>
+                <language>en</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://pretalx.c3voc.de/subscribe11/talk/8MTFPR/</url>
+                <feedback_url>https://pretalx.c3voc.de/subscribe11/talk/8MTFPR/feedback/</feedback_url>
+            </event>
+            <event guid='8645af01-17ff-5e42-a240-edb9e1ec61bd' id='58194' code='VXKUHF'>
+                <room>Raum 4</room>
+                <title>Podcasts editieren mit Ultraschall</title>
+                <subtitle></subtitle>
+                <type>Workshop</type>
+                <date>2024-10-19T17:00:00+02:00</date>
+                <start>17:00</start>
+                <duration>00:45</duration>
+                <abstract>REAPER ist die Basis von Ultraschall und bietet eine Menge an M&#246;glichkeiten mit Audio (und Video) zu arbeiten. Am Ende ist eine Frage von Stil und Bedarf, wie man herangeht. In diesem Workshop wollen wir uns gegenseitig verschiedene Herangehensweisen und Techniken zeigen und erarbeiten, wie man das Werkzeug am effektivsten einsetzen kann, um Podcasts zu effizient und sinnvoll in die gew&#252;nschte Form zu bringen.</abstract>
+                <slug>subscribe11-58194-podcasts-editieren-mit-ultraschall</slug>
+                <track>Barcamp</track>
+                <logo>/media/subscribe11/submissions/VXKUHF/Ultraschall_Cover_3k13oi3.png</logo>
+                <persons>
+                    <person id='9616'>Tim Pritlove</person>
+                </persons>
+                <language>de</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://pretalx.c3voc.de/subscribe11/talk/VXKUHF/</url>
+                <feedback_url>https://pretalx.c3voc.de/subscribe11/talk/VXKUHF/feedback/</feedback_url>
+            </event>
+            <event guid='80ab50a6-c51d-5f74-b4c7-d19783141285' id='58228' code='TDNKW7'>
+                <room>Raum 4</room>
+                <title>lernOS Podcasting Leitfaden - was fehlt?</title>
+                <subtitle></subtitle>
+                <type>Workshop</type>
+                <date>2024-10-19T19:30:00+02:00</date>
+                <start>19:30</start>
+                <duration>00:45</duration>
+                <abstract>Der [lernOS Podcasting Leitfaden](https://cogneon.github.io/lernos-podcasting/de/) ist urspr&#252;nglich aus einem Dokument von Tim Pritlove und den Sketchnotes von Dirk Primps entstanden. Der Leitfaden ist unter kostenfrei Creative Commons Lizenz ([CC BY](https://creativecommons.org/licenses/by/4.0/deed.de)) verf&#252;gbar und soll Neulingen den Einstieg ins Podcasting vereinfachen. In der Session stelle ich den Leitfaden kurz vor und wir sammeln dann gemeinsame fehlende oder verbesserungsw&#252;rdige Inhalte. Das Ergebnis wird dann in in die n&#228;chste Version des Leitfadens einflie&#223;en.
+
+[Wiki-Beitrag](https://sendegate.de/t/subscribe11-lernos-podcasting-leitfaden-was-fehlt/17359) zur gemeinsamen Dokumentation im Sendegate.
+
+Tipp: die Subscribe findet in Pr&#228;senz statt, wer sich aber zu meiner Session remote zuschalten mag, kann das &#252;ber unseren Discord Server (Beitrittslink: https://discord.com/invite/3d6zEnt) &#252;ber den Sprachkanal &quot;lernos-workshop&quot; tun.</abstract>
+                <slug>subscribe11-58228-lernos-podcasting-leitfaden-was-fehlt</slug>
+                <track>Barcamp</track>
+                
+                <persons>
+                    <person id='9652'>Simon D&#252;ckert</person>
+                </persons>
+                <language>de</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://pretalx.c3voc.de/subscribe11/talk/TDNKW7/</url>
+                <feedback_url>https://pretalx.c3voc.de/subscribe11/talk/TDNKW7/feedback/</feedback_url>
+            </event>
+            <event guid='472334be-0a09-5940-820b-5ef28f771af1' id='58200' code='QVVMP3'>
+                <room>Raum 4</room>
+                <title>Kollaborative Sendungsplanung</title>
+                <subtitle></subtitle>
+                <type>Workshop</type>
+                <date>2024-10-19T20:30:00+02:00</date>
+                <start>20:30</start>
+                <duration>00:45</duration>
+                <abstract>Sendungsplanung und Shownotes mit Podlove</abstract>
+                <slug>subscribe11-58200-kollaborative-sendungsplanung</slug>
+                <track>Barcamp</track>
+                
+                <persons>
+                    <person id='9616'>Tim Pritlove</person>
+                </persons>
+                <language>de</language>
+                <description>Der Podlove Publisher hat in der letzten Dekade vielen bei der Ver&#246;ffentlichung von Podcasts geholfen. Das Tool k&#252;mmerte sich also um alles, was nach der Aufnahme eines Podcasts erforderlich war. Aber was ist mit der Zeit davor?
+
+Wir machen uns Gedanken dar&#252;ber, wie eine effiziente Planung von Sendungen aussehen kann und sollte und bauen Werkzeuge, um vom ersten Gedanken bis zum Beginn der Aufnahme m&#246;glichst viel Arbeit zu sparen, eine Sendung im Team vorzubereiten und diese Vorbereitung auch effizient in Shownotes zu &#252;berf&#252;hren.</description>
+                <recording>
+                    <license></license>
+                    <optout>true</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://pretalx.c3voc.de/subscribe11/talk/QVVMP3/</url>
+                <feedback_url>https://pretalx.c3voc.de/subscribe11/talk/QVVMP3/feedback/</feedback_url>
+            </event>
+            
+        </room>
+        <room name='Kleiner Saal' guid='dfb6b12d-ea6f-5ac7-ad07-ab0331680bd9'>
+            <event guid='149c0817-7c28-51e6-98bc-f39938630772' id='58227' code='C8YUQS'>
+                <room>Kleiner Saal</room>
+                <title>Zeigst Du mir Deins, zeig ich Dir meins!</title>
+                <subtitle></subtitle>
+                <type>Sonstiges</type>
+                <date>2024-10-19T15:45:00+02:00</date>
+                <start>15:45</start>
+                <duration>02:45</duration>
+                <abstract>Wir zeigen uns gegenseitig unsere Podcast-Hardware und tauschen unsere Meinungen dazu aus. Bringt alle Euer Aufnahmeger&#228;t, Eure Kabellage, Eure Kopfh&#246;rer und Headsets, Eure Aufzeichnungssoftware und andere technische L&#246;sungen zur Aufnahme von Podcasts auf. Wir platzieren alles auf einem gro&#223;en Tisch und alle d&#252;rfen allen alles erkl&#228;ren.</abstract>
+                <slug>subscribe11-58227-zeigst-du-mir-deins-zeig-ich-dir-meins</slug>
+                <track></track>
+                
+                <persons>
+                    
+                </persons>
+                <language>de</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>true</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://pretalx.c3voc.de/subscribe11/talk/C8YUQS/</url>
+                <feedback_url>https://pretalx.c3voc.de/subscribe11/talk/C8YUQS/feedback/</feedback_url>
+            </event>
+            
+        </room>
+        
+    </day>
+    <day index='3' date='2024-10-20' start='2024-10-20T04:00:00+02:00' end='2024-10-21T03:59:00+02:00'>
+        <room name='Gro&#223;er Saal' guid='647ed754-8401-4baf-86d8-6259c5579709'>
+            <event guid='b0132127-1929-559b-8fec-160ad21133b8' id='58243' code='RVBVEG'>
+                <room>Gro&#223;er Saal</room>
+                <title>Was war Samstag?</title>
+                <subtitle></subtitle>
+                <type>Sonstiges</type>
+                <date>2024-10-20T10:00:00+02:00</date>
+                <start>10:00</start>
+                <duration>00:30</duration>
+                <abstract>Die Session-Hosts (oder Teilnehmer der Session) erz&#228;hlen in drei S&#228;tzen was gestern in den jeweiligen Barcamp Sessions passiert ist.</abstract>
+                <slug>subscribe11-58243-was-war-samstag</slug>
+                <track>Meta</track>
+                
+                <persons>
+                    <person id='9661'>Orga</person>
+                </persons>
+                <language>de</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://pretalx.c3voc.de/subscribe11/talk/RVBVEG/</url>
+                <feedback_url>https://pretalx.c3voc.de/subscribe11/talk/RVBVEG/feedback/</feedback_url>
+            </event>
+            <event guid='2f8e32b3-0558-5dec-968b-1e625ff4e1ef' id='58233' code='7LUKDS'>
+                <room>Gro&#223;er Saal</room>
+                <title>Die Zukunft ist dezentral: Podcasts und das Fediverse</title>
+                <subtitle></subtitle>
+                <type>Vortrag</type>
+                <date>2024-10-20T10:30:00+02:00</date>
+                <start>10:30</start>
+                <duration>00:30</duration>
+                <abstract>Das Fediverse ist ein datenschutzfreundliches, gemeinn&#252;tziges und dezentrales Netzwerk &#8211; das h&#228;ufig auf Basis von Mastodon Servern mit dem ActivityPub Protokoll umgesetzt wird. Wir wollen einen Blick darauf werden, warum diese Struktur besonders f&#252;r Podcaster:innen von Vorteil sein kann und das gleich auf mehreren Ebenen: Statt sich auf zentrale Plattformen zu verlassen, er&#246;ffnet das Fediverse neue Wege f&#252;r die unabh&#228;ngige und nachhaltige Verbreitung von Inhalten.</abstract>
+                <slug>subscribe11-58233-die-zukunft-ist-dezentral-podcasts-und-das-fediverse</slug>
+                <track>Vortr&#228;ge</track>
+                <logo>/media/subscribe11/submissions/7LUKDS/2022-05-23_lets-leave-planet-GAFAM-NATU-BATX_by-David-Rev_upOQdC9.jpg</logo>
+                <persons>
+                    <person id='9621'>Andi</person><person id='9658'>Melanie Bartos</person>
+                </persons>
+                <language>de</language>
+                <description>Die Kommunikation im Fediverse l&#228;uft nicht &#252;ber einzelne, gro&#223;e Anbieter &#8211; sondern verteilt sich auf viele kleine, miteinander verbundene Instanzen. Das gibt Podcaster:innen mehr Kontrolle &#252;ber die Art und Weise, wie sie mit ihrem Publikum in Kontakt treten. Auch das Hosting von Podcasts wird durch die dezentrale Struktur flexibler und erm&#246;glicht eine gr&#246;&#223;ere Unabh&#228;ngigkeit von kommerziellen Plattformen. Wir zeigen au&#223;erdem, wie das Fediverse nicht nur ein Raum f&#252;r neue Netzwerke bietet, sondern auch eine Antwort auf die Herausforderungen der zunehmend zersplitterten, datenkapitalistischen Social-Media-Landschaft sein kann. 
+
+G&#228;nzlich durch die rosa Brille schauen wollen wir hier aber auch nicht: Viele Strukturen sind noch ausbauf&#228;hig, die Anzahl der User:innen w&#228;chst eher schleppend und f&#252;r viele Menschen gibt es ziemlich viele Einstiegsh&#252;rden. Welche Potenziale wir noch aussch&#246;pfen k&#246;nnten und was es daf&#252;r braucht &#8211; dar&#252;ber wollen wir mit euch diskutieren.</description>
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://pretalx.c3voc.de/subscribe11/talk/7LUKDS/</url>
+                <feedback_url>https://pretalx.c3voc.de/subscribe11/talk/7LUKDS/feedback/</feedback_url>
+            </event>
+            <event guid='a6f568e9-83fc-5b27-a2ad-0e5e61d48b38' id='58184' code='TDZEXZ'>
+                <room>Gro&#223;er Saal</room>
+                <title>Plattformfrei und Spa&#223; dabei!</title>
+                <subtitle></subtitle>
+                <type>Vortrag</type>
+                <date>2024-10-20T11:00:00+02:00</date>
+                <start>11:00</start>
+                <duration>00:30</duration>
+                <abstract>Elons Musk &#220;bernahme und Zerst&#246;rung von Twitter hat uns gezeigt warum Abh&#228;ngigkeit von Plattformen eine sehr schlechte Idee sind. Was Podcasts angeht steuern wir gerade auf solche Abh&#228;ngigkeiten zu, dabei ist das gerade bei diesem Medium v&#246;llig unn&#246;tig.</abstract>
+                <slug>subscribe11-58184-plattformfrei-und-spa-dabei</slug>
+                <track>Vortr&#228;ge</track>
+                <logo>/media/subscribe11/submissions/TDZEXZ/plattformfrei_HGZvZNl.png</logo>
+                <persons>
+                    <person id='9617'>MacSnider</person>
+                </persons>
+                <language>de</language>
+                <description>Stellt euch vor ein nicht ausgelasteter Milliard&#228;r, nennen wir ihn Nole Smuk, kauft Spotify auf und beschlie&#223;t dass alle Podcasts der Kategorie $f&#252;gthierdieKategoriedererPodcastseindieihrammeistenh&#246;rt rausgeschmissen werden. Klingt nicht so geil oder?
+
+&quot;Plattformfrei und Spa&#223; dabei!&quot; sagte mal ein weiser Mensch. Die &#220;bernahme und Zerst&#246;rung von Twitter durch Elon Musk hat uns gezeigt warum wir diesen Spruch verinnerlichen sollten. Podcasts haben schon immer Plattformfrei funktioniert, Big Player wie Spotify, Audible &amp; Co. haben sie sicher einer gr&#246;&#223;eren Masse n&#228;her gebracht, aber gebraucht haben wir sie eigentlich nie. Doch wir sind gerade dabei uns in diese sehr ungesunde Abh&#228;ngigkeit zu begeben, auf Konsumenten wie Produzenten Seite.
+
+Dabei hat gerade das Medium Audio, aus technischer Sicht, das &#252;berhaupt nicht n&#246;tig, es gibt etliche Podcast Apps die mit ihrem Feature-Set einen deutlich besseren Konsum erm&#246;glichen und auch Hosting M&#246;glichkeiten gibt es fast mehr als Sand am Strand. Die erfolgreichsten und bekanntesten Podcaster waren es schon bevor es Spotify &amp; Co. gab oder Leute wussten was Podcasts sind ist.</description>
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://pretalx.c3voc.de/subscribe11/talk/TDZEXZ/</url>
+                <feedback_url>https://pretalx.c3voc.de/subscribe11/talk/TDZEXZ/feedback/</feedback_url>
+            </event>
+            <event guid='153749fb-e7d0-5850-963e-58276c07e8a9' id='58191' code='L9ZTDF'>
+                <room>Gro&#223;er Saal</room>
+                <title>Free your Podcasts, Free your Audience. (Podcast Publishing in the Fediverse with Castopod)</title>
+                <subtitle></subtitle>
+                <type>Vortrag</type>
+                <date>2024-10-20T11:30:00+02:00</date>
+                <start>11:30</start>
+                <duration>00:30</duration>
+                <abstract>As the landscape of podcasting evolves, so does the need for innovative tools that empower creators to take control of their content and distribution.
+
+Enter Castopod, an open-source podcast hosting platform that seamlessly integrates with the Fediverse, offering unprecedented autonomy and connection in the world of podcasting.</abstract>
+                <slug>subscribe11-58191-free-your-podcasts-free-your-audience-podcast-publishing-in-the-fediverse-with-castopod</slug>
+                <track>Vortr&#228;ge</track>
+                <logo>/media/subscribe11/submissions/L9ZTDF/locks-6574_HOvRHGH.jpg</logo>
+                <persons>
+                    <person id='9623'>Benjamin Bellamy</person>
+                </persons>
+                <language>en</language>
+                <description>In this 30-minute talk, we&apos;ll explore how Castopod enables podcasters to publish directly to the Fediverse, bypassing traditional gatekeepers and fostering a decentralized, community-driven approach to content sharing.
+
+We&apos;ll dive into the technical aspects of Castopod, its commitment to open-source principles, and how it aligns with the values of the Subscribe community&#8212;promoting independence, creativity, and collaboration.
+
+You will gain insights into how Castopod not only enhances the podcasting experience but also contributes to the broader open-web movement, making it a vital tool for the future of podcasting.
+
+Whether you&apos;re a podcaster, developer, or passionate listener, this session will inspire you to rethink how podcasts are created, shared, and consumed in a rapidly changing digital landscape.</description>
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://pretalx.c3voc.de/subscribe11/talk/L9ZTDF/</url>
+                <feedback_url>https://pretalx.c3voc.de/subscribe11/talk/L9ZTDF/feedback/</feedback_url>
+            </event>
+            <event guid='86fa89be-45dc-5077-a078-b603e4e308d6' id='58251' code='CXJDHN'>
+                <room>Gro&#223;er Saal</room>
+                <title>*lustigen Titel einf&#252;gen* &#8211; ein Impulsvortrag</title>
+                <subtitle></subtitle>
+                <type>Lightning Talk</type>
+                <date>2024-10-20T12:30:00+02:00</date>
+                <start>12:30</start>
+                <duration>00:15</duration>
+                <abstract>Humor ist nicht dasselbe wie Comedy! Humor ist das Gegenteil! Meine These: Erfolgreiche Podcasts kommen ohne Humor nicht aus &#8211; er ist entscheidend, um aus H&#246;rer*innen Fans zu machen. Humor pr&#228;gt den Independent-Podcast seit dem ersten Tag. In diesem Impulsvortrag werde ich anhand von Beispielen zeigen, wie wir Humor oft unbewusst als scharfes Schwert einsetzen, um eine lebenswerte Gesellschaft zu gestalten. Humor in Podcasts ist kein schm&#252;ckendes Beiwerk, sondern der Kern unserer Haltung zur Welt und zu unseren Inhalten. Erst er macht aus &#8222;Radio&#8220; einen &#8222;Podcast&#8220;. W&#252;rdigen wir ihn!</abstract>
+                <slug>subscribe11-58251-lustigen-titel-einfugen-ein-impulsvortrag</slug>
+                <track></track>
+                
+                <persons>
+                    <person id='9620'>Danny Frede</person>
+                </persons>
+                <language>en</language>
+                <description>Humor ist nicht dasselbe wie Comedy! Humor ist das Gegenteil! Meine These: Erfolgreiche Podcasts kommen ohne Humor nicht aus &#8211; er ist entscheidend, um aus H&#246;rer*innen Fans zu machen. Humor pr&#228;gt den Independent-Podcast seit dem ersten Tag. In diesem Impulsvortrag werde ich anhand von Beispielen zeigen, wie wir Humor oft unbewusst als scharfes Schwert einsetzen, um eine lebenswerte Gesellschaft zu gestalten. Humor in Podcasts ist kein schm&#252;ckendes Beiwerk, sondern der Kern unserer Haltung zur Welt und zu unseren Inhalten. Erst er macht aus &#8222;Radio&#8220; einen &#8222;Podcast&#8220;. W&#252;rdigen wir ihn!</description>
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://pretalx.c3voc.de/subscribe11/talk/CXJDHN/</url>
+                <feedback_url>https://pretalx.c3voc.de/subscribe11/talk/CXJDHN/feedback/</feedback_url>
+            </event>
+            <event guid='1818b23b-cc9c-5d02-ba54-7f33d3590c09' id='58211' code='UKFXVC'>
+                <room>Gro&#223;er Saal</room>
+                <title>Vom Spieltisch zum Podcast: Die Kunst, authentisch zu bleiben</title>
+                <subtitle></subtitle>
+                <type>Vortrag</type>
+                <date>2024-10-20T14:10:00+02:00</date>
+                <start>14:10</start>
+                <duration>00:30</duration>
+                <abstract>Kleine Rollenspiel-Podcasts stehen vor gro&#223;en Herausforderungen. Als Spielleitung wollen sowohl die Spielrunde als auch das Publikum abgeholt werden, doch die Erwartungen und Bed&#252;rfnisse dieser beiden Gruppen sind unterschiedlich. Also bleibt die Frage am Ende des Tages: Handeln wir authentisch? Und was ist das eigentlich&#8230;?!</abstract>
+                <slug>subscribe11-58211-vom-spieltisch-zum-podcast-die-kunst-authentisch-zu-bleiben</slug>
+                <track>Vortr&#228;ge</track>
+                <logo>/media/subscribe11/submissions/UKFXVC/Rollenspiel_Rhapsody_Logo_dYIntMx.png</logo>
+                <persons>
+                    <person id='9634'>Oliver K&#252;ck</person><person id='9662'>Nils Wiedemann</person>
+                </persons>
+                <language>de</language>
+                <description>Jahrelang Rollenspieler, pl&#246;tzlich Podcaster. Erst wirkt es identisch, so als w&#252;rde man bei der &#252;blichen Rollenspielrunde einfach ein Mikro dazustellen. Doch Moment mal, was ist so ein Pen-and-Paper-Rollenspiel eigentlich? Gemeinsam wird hier eine Abenteuergeschichte erz&#228;hlt, in der die Gruppe einzelne Personen und deren F&#228;higkeiten und Tr&#228;ume ausspielen. Ziel ist die Erz&#228;hlung einer spannenden und interessanten Geschichte, &#252;ber die man gemeinsam fachsimpeln und scherzen kann. Als Spielleiter, der die Rahmenhandlung gestaltet, ist es manchmal gar nicht so einfach, der gesamten Runde gerecht zu werden. Mit einem Podcast-Publikum ist jedoch pl&#246;tzlich alles anders: Nicht nur der Handvoll Personen am Tisch soll nun eine interessante Geschichte erz&#228;hlt werden, sondern auch einer un&#252;berblickbar gro&#223;en Anzahl an Ohren quer in Deutschland und der Welt. Wir berichten von unseren Erfahrungen damit, dem gro&#223;en R&#228;tsel der Authentizit&#228;t &#8211; und unserer Antwort darauf.</description>
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://pretalx.c3voc.de/subscribe11/talk/UKFXVC/</url>
+                <feedback_url>https://pretalx.c3voc.de/subscribe11/talk/UKFXVC/feedback/</feedback_url>
+            </event>
+            <event guid='82d418e0-adda-5b17-87f8-5681afb8d300' id='58241' code='YWNPK3'>
+                <room>Gro&#223;er Saal</room>
+                <title>Abschlussrunde</title>
+                <subtitle></subtitle>
+                <type>Vortrag</type>
+                <date>2024-10-20T15:00:00+02:00</date>
+                <start>15:00</start>
+                <duration>01:00</duration>
+                <abstract>Die SUBSCRIBE 11 findet ihren kr&#246;nenden Abschluss und wir treffen uns noch einmal in gro&#223;er Runde um unsere Erfahrungen des Wochenendes.</abstract>
+                <slug>subscribe11-58241-abschlussrunde</slug>
+                <track>Meta</track>
+                
+                <persons>
+                    <person id='9616'>Tim Pritlove</person><person id='9661'>Orga</person>
+                </persons>
+                <language>de</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://pretalx.c3voc.de/subscribe11/talk/YWNPK3/</url>
+                <feedback_url>https://pretalx.c3voc.de/subscribe11/talk/YWNPK3/feedback/</feedback_url>
+            </event>
+            
+        </room>
+        <room name='Raum 6' guid='647ed754-8401-4baf-86d8-6259c5579710'>
+            <event guid='d895b4f5-4131-5b04-a41d-d95b471904a5' id='58202' code='LUV8EX'>
+                <room>Raum 6</room>
+                <title>Erstellung und Nutzung von Transkription und LLMs f&#252;r Podcasts</title>
+                <subtitle></subtitle>
+                <type>Workshop</type>
+                <date>2024-10-20T10:00:00+02:00</date>
+                <start>10:00</start>
+                <duration>00:45</duration>
+                <abstract>Wir lernen, wie man aus seinen Podcasts Transkripte generiert und wie man sie in Feed und in die eigene Website einbindet, wie Transkripte heute schon von Podcast Clients unterst&#252;tzt werden und wie man dar&#252;berhinaus und in Zukunft diese nutzt, um ein noch besseres Angebot zu machen.</abstract>
+                <slug>subscribe11-58202-erstellung-und-nutzung-von-transkription-und-llms-fur-podcasts</slug>
+                <track>Barcamp</track>
+                
+                <persons>
+                    <person id='9616'>Tim Pritlove</person>
+                </persons>
+                <language>de</language>
+                <description>Durch neue Machine-Learning-Systeme wie Whisper werden Transkripte immer einfacher erstellbar, werden dabei auch immer treffsicherer. Die Automatisierung der Transkription erzeugt zwar noch viele Fehler, aber auch fehlerhafte Transkripte k&#246;nnen schon sehr dabei helfen, Inhalte zu finden und wiederzufinden. Die Zusammenfassungen von LLMs sind dar&#252;berhinaus hilfreich thematische Zusammenfassungen und automatische Kapitelerkennung durchf&#252;hren zu lassen.  Im Workshop schauen wir, was es f&#252;r Werkzeuge gibt, wie man diese einsetzt und diskutieren das Hin und Wider dieser Technologien.</description>
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://pretalx.c3voc.de/subscribe11/talk/LUV8EX/</url>
+                <feedback_url>https://pretalx.c3voc.de/subscribe11/talk/LUV8EX/feedback/</feedback_url>
+            </event>
+            <event guid='aefcf606-b0fa-5074-b88f-4876dd2f6ae7' id='58252' code='GNZT9U'>
+                <room>Raum 6</room>
+                <title>Podcast-Sticker erstellen - ein Erfahrungsaustausch</title>
+                <subtitle></subtitle>
+                <type>Workshop</type>
+                <date>2024-10-20T11:30:00+02:00</date>
+                <start>11:30</start>
+                <duration>00:30</duration>
+                <abstract>Kurzanleitung zur Sticker-Erstellung und Erfahrungsaustausch</abstract>
+                <slug>subscribe11-58252-podcast-sticker-erstellen-ein-erfahrungsaustausch</slug>
+                <track>Barcamp</track>
+                
+                <persons>
+                    <person id='9667'>Imogen H&#252;sing</person>
+                </persons>
+                <language>de</language>
+                <description>Hier ist auch noch meine kleine (eigentlich eher f&#252;r meine Fachschaft interne) Anleitung zum Sticker erstellen. Das ist eine Dokumentation der Schritte, die ich mir bei meinen ersten Stickern erarbeitet habe und die f&#252;r mich funktioniert.</description>
+                <recording>
+                    <license></license>
+                    <optout>true</optout>
+                </recording>
+                <links></links>
+                <attachments>
+                    <attachment href="https://pretalx.c3voc.de/media/subscribe11/submissions/GNZT9U/resources/Guide_to_sticker_printing_with_Wir_machen_Druck_U7Gch3Y.pdf">Sticker Tep-by-Step</attachment>
+                </attachments>
+
+                <url>https://pretalx.c3voc.de/subscribe11/talk/GNZT9U/</url>
+                <feedback_url>https://pretalx.c3voc.de/subscribe11/talk/GNZT9U/feedback/</feedback_url>
+            </event>
+            <event guid='82c42f85-f5c3-51ef-8f07-19ad5ed901e8' id='58192' code='DXWG7N'>
+                <room>Raum 6</room>
+                <title>Hands-On with Castopod: Self-Hosting and Publishing Your Podcast on the Fediverse</title>
+                <subtitle></subtitle>
+                <type>Workshop</type>
+                <date>2024-10-20T12:30:00+02:00</date>
+                <start>12:30</start>
+                <duration>00:45</duration>
+                <abstract>Take control of your podcasting journey with Castopod, the open-source platform designed for all creators.
+
+In this 45-minute workshop, you&#8217;ll get a comprehensive, hands-on experience in setting up your own Castopod server and learn how to publish your podcast.
+
+We&#8217;ll dive into the platform&#8217;s intuitive interface, exploring how to upload episodes, manage your RSS feed, and customize your podcast&#8217;s public page.
+
+We&#8217;ll also touch on advanced features like integrating with Mastodon and other Fediverse platforms, enabling you to directly engage with your audience in a decentralized environment.</abstract>
+                <slug>subscribe11-58192-hands-on-with-castopod-self-hosting-and-publishing-your-podcast-on-the-fediverse</slug>
+                <track>Barcamp</track>
+                <logo>/media/subscribe11/submissions/DXWG7N/pexels-benjamin-bellamy-11920436_i8ZaUlU.jpg</logo>
+                <persons>
+                    <person id='9623'>Benjamin Bellamy</person>
+                </persons>
+                <language>en</language>
+                <description>This workshop is ideal for podcasters, developers, and tech enthusiasts who are eager to gain the skills needed to self-host and take full ownership of their podcasting content.
+
+By the end of the session, you&#8217;ll have a fully operational Castopod instance and the knowledge to maintain and grow your podcast independently.</description>
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://pretalx.c3voc.de/subscribe11/talk/DXWG7N/</url>
+                <feedback_url>https://pretalx.c3voc.de/subscribe11/talk/DXWG7N/feedback/</feedback_url>
+            </event>
+            <event guid='fca062ac-c67b-53b6-8399-8561df91c8d0' id='58240' code='E7FZZA'>
+                <room>Raum 6</room>
+                <title>Mach schneller!</title>
+                <subtitle></subtitle>
+                <type>Workshop</type>
+                <date>2024-10-20T14:15:00+02:00</date>
+                <start>14:15</start>
+                <duration>00:45</duration>
+                <abstract>Tipps und Tricks, wie man den eigenen Podcast &quot;beschleunigt&quot; (Feed, Webseite und Audio-Downloads)</abstract>
+                <slug>subscribe11-58240-mach-schneller</slug>
+                <track>Barcamp</track>
+                
+                <persons>
+                    <person id='9663'>Jochen</person>
+                </persons>
+                <language>de</language>
+                <description>In dem Workshop soll zuerst ein kurzer &#220;berblick gegeben werden, welche M&#246;glichkeiten es gibt, den eigenen  Podcast zu beschleunigen. Im Anschluss k&#246;nnen die Tipps und Tricks unter Anleitung direkt ausprobiert werden (sofern m&#246;glich, Laptop und Zugang zur Webseite, Wordpress, etc. vorausgesetzt).</description>
+                <recording>
+                    <license></license>
+                    <optout>true</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://pretalx.c3voc.de/subscribe11/talk/E7FZZA/</url>
+                <feedback_url>https://pretalx.c3voc.de/subscribe11/talk/E7FZZA/feedback/</feedback_url>
+            </event>
+            
+        </room>
+        <room name='Raum 4' guid='7f7b255f-76fe-5eea-968c-b0e23baa4dc7'>
+            <event guid='08c90576-d071-565c-b895-d446d8cfba8c' id='58221' code='DFCPFY'>
+                <room>Raum 4</room>
+                <title>Sprechen &amp; Stimme &#8211; eine Einf&#252;hrung</title>
+                <subtitle></subtitle>
+                <type>Workshop</type>
+                <date>2024-10-20T11:00:00+02:00</date>
+                <start>11:00</start>
+                <duration>00:45</duration>
+                <abstract>Unsere Stimme ist das Markenzeichen unserer Podcasts und m&#246;chte gut gef&#252;hrt und eingesetzt werden. In diesem Workshop geht es um die Basics des &#8222;guten Sprechens&#8220;, das aktive H&#246;ren, das Besserwerden im Reden und dem Spass dabei &#8230; ausserdem um eine Mandel-OP und was sie mit dem &#8222;Rachen-R&#8220; antun kann. Wenn das noch nicht reicht: Wir machen uns gemeinsam l&#228;cherlich mit infantilen Stimm&#252;bungen! HINWEIS: Dieser Workshop richtet sich an Einsteiger*innen und k&#246;nnte euch auf einer vergangenen SUBSCRIBE schonmal begegnet sein.</abstract>
+                <slug>subscribe11-58221-sprechen-stimme-eine-einfuhrung</slug>
+                <track>Barcamp</track>
+                <logo>/media/subscribe11/submissions/DFCPFY/Vortrag_Cover_Sprechen_UYlZFyH.jpg</logo>
+                <persons>
+                    <person id='9643'>Sven Sedivy</person>
+                </persons>
+                <language>en</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://pretalx.c3voc.de/subscribe11/talk/DFCPFY/</url>
+                <feedback_url>https://pretalx.c3voc.de/subscribe11/talk/DFCPFY/feedback/</feedback_url>
+            </event>
+            <event guid='fff97f76-3b92-563a-8107-a35d69686b89' id='58205' code='777CWX'>
+                <room>Raum 4</room>
+                <title>Der ultimative RODECaster Pro II Workshop</title>
+                <subtitle></subtitle>
+                <type>Workshop</type>
+                <date>2024-10-20T12:30:00+02:00</date>
+                <start>12:30</start>
+                <duration>00:45</duration>
+                <abstract>Der RODECaster Pro II ist ein m&#228;chtiger Mixer, der speziell auf den Bedarf von Podcaster:innen zugeschnitten ist. In dem Workshop gehen wir durch das Setup des Ger&#228;ts und durch alle Einstellungen, die man an dem Ger&#228;t vornehmen kann. Au&#223;erdem werden verschiedene Nutzungs-Szenarien besprochen und ausprobiert, wie man Settings richtig speichert und andere Aspekte.</abstract>
+                <slug>subscribe11-58205-der-ultimative-rodecaster-pro-ii-workshop</slug>
+                <track>Barcamp</track>
+                
+                <persons>
+                    <person id='9616'>Tim Pritlove</person>
+                </persons>
+                <language>de</language>
+                <description>https://sendegate.de/t/das-ultimative-rodecaster-pro-ii-review/16825</description>
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://pretalx.c3voc.de/subscribe11/talk/777CWX/</url>
+                <feedback_url>https://pretalx.c3voc.de/subscribe11/talk/777CWX/feedback/</feedback_url>
+            </event>
+            <event guid='e5944cb1-56ae-5e04-ace9-01e43472053f' id='58238' code='TRPBZK'>
+                <room>Raum 4</room>
+                <title>Planungsmeeting/ Kickoff Sendezentrum 38C3</title>
+                <subtitle></subtitle>
+                <type>Workshop</type>
+                <date>2024-10-20T14:15:00+02:00</date>
+                <start>14:15</start>
+                <duration>00:45</duration>
+                <abstract>Nach der Subscribe ist vor dem Podstock. Dann sind es noch 2 Monate. Gute Zeit sich zusammenzufinden, die Planung zu machen und die Orga zusammenzufinden.</abstract>
+                <slug>subscribe11-58238-planungsmeeting-kickoff-sendezentrum-38c3</slug>
+                <track>Barcamp</track>
+                
+                <persons>
+                    <person id='9652'>Simon D&#252;ckert</person>
+                </persons>
+                <language>de</language>
+                <description>Wichtige Fragen:
+* Wer macht mit, wer macht was?
+* Wer setzt sich den Hut auf? (letztes Jahr hat sich glaube ich gezeigt dass eine Person zur Auf-/Abbau Koordination wichtig ist)
+* Wie gestalten wir die Assembly, wie viel &#252;bernehmen wir aus dem Vorjahr, was machen wir anders?</description>
+                <recording>
+                    <license></license>
+                    <optout>false</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://pretalx.c3voc.de/subscribe11/talk/TRPBZK/</url>
+                <feedback_url>https://pretalx.c3voc.de/subscribe11/talk/TRPBZK/feedback/</feedback_url>
+            </event>
+            
+        </room>
+        <room name='Kleiner Saal' guid='dfb6b12d-ea6f-5ac7-ad07-ab0331680bd9'>
+            <event guid='59ac41e7-083e-5292-bf16-0f9e15097c7a' id='58250' code='3397EW'>
+                <room>Kleiner Saal</room>
+                <title>Podcast-Stammtische und Podcast-Meetups organisieren</title>
+                <subtitle></subtitle>
+                <type>Workshop</type>
+                <date>2024-10-20T13:00:00+02:00</date>
+                <start>13:00</start>
+                <duration>00:45</duration>
+                <abstract>[Andi](https://pretalx.c3voc.de/subscribe11/speaker/GZM83A/) und [Martin](https://pretalx.c3voc.de/subscribe11/speaker/9P7DNH/) organisieren das Podcast Meetup M&#252;nchen (https://podcast-muc.de/). Wir wollen mit euch dar&#252;ber sprechen, wie man so ein Meetup organisieren kann und einsammeln, wie ihr das macht oder euch w&#252;nscht. &#220;brigens: Uns gibt es auch bei [media.ccc.de](https://media.ccc.de/c/podcast-muc).</abstract>
+                <slug>subscribe11-58250-podcast-stammtische-und-podcast-meetups-organisieren</slug>
+                <track>Barcamp</track>
+                
+                <persons>
+                    <person id='9621'>Andi</person><person id='9656'>Martin Krumsdorf</person>
+                </persons>
+                <language>en</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>true</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://pretalx.c3voc.de/subscribe11/talk/3397EW/</url>
+                <feedback_url>https://pretalx.c3voc.de/subscribe11/talk/3397EW/feedback/</feedback_url>
+            </event>
+            <event guid='2a81eb9d-21fa-572c-8284-9d94581f247d' id='58248' code='EDD7GT'>
+                <room>Kleiner Saal</room>
+                <title>ARD/ZDF/&#214;R Selbesthilfegruppe</title>
+                <subtitle></subtitle>
+                <type>Workshop</type>
+                <date>2024-10-20T14:00:00+02:00</date>
+                <start>14:00</start>
+                <duration>00:20</duration>
+                <abstract>Barcamp Session f&#252;r alle die im &#246;ffentlich rechtlichen Rundfunk arbeiten oder Fragen zu deren Produkten haben
+
+**Update:** Wir machen das im Nachgang als Online-Session, wenn ihr daran teilnehmen wollt schreibt einfach Andi im Sendegate an &#8211; er k&#252;mmert sich dann um die Terminfindung.</abstract>
+                <slug>subscribe11-58248-ard-zdf-or-selbesthilfegruppe</slug>
+                <track>Barcamp</track>
+                
+                <persons>
+                    <person id='9621'>Andi</person>
+                </persons>
+                <language>de</language>
+                
+                <recording>
+                    <license></license>
+                    <optout>true</optout>
+                </recording>
+                <links></links>
+                <attachments></attachments>
+
+                <url>https://pretalx.c3voc.de/subscribe11/talk/EDD7GT/</url>
+                <feedback_url>https://pretalx.c3voc.de/subscribe11/talk/EDD7GT/feedback/</feedback_url>
+            </event>
+            
+        </room>
+        
+    </day>
+    
+</schedule>

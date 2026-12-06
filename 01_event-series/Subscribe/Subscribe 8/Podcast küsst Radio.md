@@ -2,7 +2,7 @@
 type: talk
 name: Podcast küsst Radio
 url: https://www.youtube.com/watch?v=TVZo0JfswUs
-date: Oktober 2016
+date: 2016-10
 event: "[[Subscribe 8]]"
 speakers:
   - Lothar Bodingbauer

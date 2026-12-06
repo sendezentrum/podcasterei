@@ -2,7 +2,7 @@
 type: talk
 name: "Podcasting: State of the Unicorn"
 url: https://www.youtube.com/watch?v=zHNZBUFBpTE
-date: Oktober 2016
+date: 2016-10
 event: "[[Subscribe 8]]"
 speakers:
   - "[[Tim Pritlove]]"

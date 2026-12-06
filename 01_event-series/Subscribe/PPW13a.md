@@ -3,7 +3,7 @@ type: Event
 name: 1. Podlove Podcaster Workshop (PPW)
 url: https://metaebene.me/blog/2013/03/15/podlove-podcaster-workshop/
 schedule_url: https://frab.sendegate.de/de/ppw13a/public/schedule
-date: Mai 2013
+date: 2013-05-04/2013-05-05
 edition: 1
 location: Berlin
 

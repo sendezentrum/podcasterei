@@ -2,7 +2,7 @@
 type: EventSeries
 name: re:publica
 url: https://re-publica.com/
-date: seit 2007 (jährlich, Berlin)
+inception: 2007
 
 audience:
   - "[[Netzpolitiker:innen]]"

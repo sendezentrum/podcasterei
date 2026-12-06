@@ -2,7 +2,7 @@
 type: talk
 name: Ultraschall für Fortgeschrittene
 url: https://media.ccc.de/v/subscribe10-19-ultraschall-fr-fortgeschrittene
-date: März 2019
+date: 2019-03
 event: "[[Subscribe 10]]"
 speakers:
   - "Udo Sauer"

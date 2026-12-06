@@ -2,7 +2,7 @@
 type: talk
 name: "Stefan Trauth: Podlive und die Podlove Streaming Extension"
 url: https://www.youtube.com/watch?v=pwEqxeYoEmk
-date: Oktober 2017
+date: 2017-10
 event: "[[Subscribe 9]]"
 speakers:
   - Stefan Trauth

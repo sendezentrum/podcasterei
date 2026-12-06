@@ -2,7 +2,7 @@
 type: talk
 name: Die Schweizer Podcastserie Edi – Leben am Limit
 url: https://media.ccc.de/v/subscribe10-16-die-schweizer-podcastserie-edi-leben-am-limit-eine-wahre-geschichte-neu-erzhlt
-date: März 2019
+date: 2019-03
 event: "[[Subscribe 10]]"
 speakers:
   - Céline Raval

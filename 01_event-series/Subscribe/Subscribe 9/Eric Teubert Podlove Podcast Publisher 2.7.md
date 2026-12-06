@@ -2,7 +2,7 @@
 type: talk
 name: "Eric Teubert: Podlove Podcast Publisher 2.7"
 url: https://www.youtube.com/watch?v=0k_1gIRrzwU
-date: Oktober 2017
+date: 2017-10
 event: "[[Subscribe 9]]"
 speakers:
   - "[[Eric Teubert]]"

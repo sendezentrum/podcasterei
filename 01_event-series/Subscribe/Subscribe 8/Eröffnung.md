@@ -2,7 +2,7 @@
 type: talk
 name: Eröffnung
 url: https://www.youtube.com/watch?v=gDo5c620454
-date: Oktober 2016
+date: 2016-10
 event: "[[Subscribe 8]]"
 speakers:
   - "[[Claudia Krell]]"

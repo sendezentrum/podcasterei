@@ -2,7 +2,7 @@
 type: talk
 name: Ultraschall 2.0
 url: https://www.youtube.com/watch?v=xgWthDHSswg
-date: November 2015
+date: 2015-11
 event: "[[PPW15b]]"
 speakers:
   - "[[Ralf Stockmann]]"

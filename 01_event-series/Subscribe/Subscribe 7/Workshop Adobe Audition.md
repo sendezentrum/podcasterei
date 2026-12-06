@@ -2,7 +2,7 @@
 type: talk
 name: "Workshop: Adobe Audition"
 url: https://www.youtube.com/watch?v=Oxm4uA-koNo
-date: Mai 2016
+date: 2016-05
 event: "[[Subscribe 7]]"
 speakers: []
 video: "https://www.youtube.com/watch?v=Oxm4uA-koNo"

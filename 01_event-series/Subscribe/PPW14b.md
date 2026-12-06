@@ -3,7 +3,7 @@ type: Event
 name: 4. Podlove Podcaster Workshop (PPW14b)
 url: https://metaebene.me/blog/2014/08/17/4-podlove-podcaster-workshop-in-berlin-am-22-23-november-2014/
 schedule_url: https://frab.sendegate.de/de/ppw14b/public/schedule
-date: November 2014
+date: 2014-11-22/2014-11-23
 edition: 4
 location: Berlin
 

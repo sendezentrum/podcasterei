@@ -2,7 +2,7 @@
 type: Event
 name: SUBSCRIBE 9
 url: https://das-sendezentrum.de/subscribe/sub9
-date: Oktober 2017
+date: 2017-10-27/2017-10-29
 edition: 9
 where: München
 

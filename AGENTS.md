@@ -25,12 +25,22 @@ Remote `origin` (`ssh://git@codeberg.org/sendezentrum/podcasterei.git`) is confi
 
 All notes use YAML frontmatter. The `type` field uses [schema.org](https://schema.org) type names. The `type` field determines the template:
 
-- **Person** (`templates/Personen_Vorlage.md`): `name`, `datum`, `contributes`, `orgs`, `podcasts`, `topics`, `source`, `checked`
+- **Person** (`templates/Personen_Vorlage.md`): `name`, `contributes`, `orgs`, `podcasts`, `topics`, `source`, `checked`
 - **Project** (`templates/Projekt_Vorlage.md`): `name`, `beteiligte`, `podcasts`, `events`, `topics`, `source`, `checked`
 - **Organization** (`templates/Firma_Vorlage.md`): `name`, `podcasts`, `projekte`, `labels`, `events`, `topics`, `source`, `checked`
-- **Event** (`templates/Event_Vorlage.md`): `name`, `datum`, `participants`, `orgs`, `podcasts`, `topics`, `source`, `checked`
+- **Event** (`templates/Event_Vorlage.md`): `name`, `date`, `participants`, `orgs`, `podcasts`, `topics`, `source`, `checked`
 - **PodcastSeries** (shows): `name`, `participants`, `orgs`, `podcasts`, `topics`, `url`, `inception`, `source`, `checked`
 - **PodcastEpisode** (individual talks): `name`, `event`, `speakers`, `video`, `topics`, `source`, `checked`
+- **EventSeries**: `name`, `inception` (year), `url`, `organizers`, `topics`, `source`, `checked`
+
+### Dates
+
+All dates are ISO 8601 (the old field name `datum` is replaced by `date`):
+
+- **Events / editions**: `date: 2016-05-06/2016-05-08` (interval start/end), a single day as `date: 2016-06-04`; if only month or year is known, `date: 2016-05` or `date: 2016`.
+- **Talks / sessions**: `date: 2024-10-20 15:00` (local time) plus `duration: 00:45`; if only the month is known, `date: 2016-05`.
+- **Series and shows**: `inception: 2013` (year of the first edition/episode), no `date`.
+- Schedules: `schedule_url` (where the schedule was published), `schedule_xml` / `schedule_json` (repo path of the stored copy under `raw/events/<series>/`). `scripts/fetch_schedule.py` downloads a schedule and sets these fields.
 
 Custom subtypes in use (not strict schema.org, treated as refinements of Organization/Event):
 `PodcastLabel`, `PodcastNetwork`, `EventSeries`, `talk`

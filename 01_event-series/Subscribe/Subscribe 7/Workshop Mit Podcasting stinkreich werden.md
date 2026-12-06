@@ -2,7 +2,7 @@
 type: talk
 name: "Workshop: Mit Podcasting stinkreich werden"
 url: https://www.youtube.com/watch?v=s-AsSv04Na4
-date: Mai 2016
+date: 2016-05
 event: "[[Subscribe 7]]"
 speakers: []
 video: "https://www.youtube.com/watch?v=s-AsSv04Na4"

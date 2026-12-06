@@ -2,7 +2,7 @@
 type: talk
 name: SUBSCRIBE NOW! Eröffnung
 url: https://www.youtube.com/watch?v=Il9WSz_NlPs
-date: Mai 2016
+date: 2016-05
 event: "[[Subscribe 7]]"
 speakers:
   - "[[Tim Pritlove]]"

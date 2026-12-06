@@ -2,8 +2,7 @@
 type: Event
 name: GanzOhr 2026
 url: https://wissenschaftspodcasts.de/blog/ganzohr-2026-treffen-der-wissen-schafts-podcaster-innen/
-start: 2026-09-25
-end:   2026-09-27
+date: 2026-09-25/2026-09-27
 
 participants:
   - "[[Wissenschaftspodcaster:innen]]"

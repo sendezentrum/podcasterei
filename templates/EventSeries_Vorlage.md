@@ -2,7 +2,6 @@
 type: EventSeries
 name:
 inception:
-date:
 url:
 
 speakers:

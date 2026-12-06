@@ -2,8 +2,7 @@
 type: Event
 name: Podcamp 2018
 edition: 3
-start: 2018
-end:
+date: 2018
 url: https://podcamp.de/2018-2/
 
 organizers:

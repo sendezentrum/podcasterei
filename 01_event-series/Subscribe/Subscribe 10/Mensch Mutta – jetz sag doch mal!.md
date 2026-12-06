@@ -2,7 +2,7 @@
 type: talk
 name: Mensch Mutta – jetz sag doch mal!
 url: https://media.ccc.de/v/subscribe10-32-mensch-mutta-jetz-sag-doch-mal-
-date: März 2019
+date: 2019-03
 event: "[[Subscribe 10]]"
 speakers:
   - Katharina Thoms

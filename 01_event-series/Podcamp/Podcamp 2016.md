@@ -2,8 +2,7 @@
 type: Event
 name: Podcamp 2016
 edition: 1
-start: 2016
-end:
+date: 2016
 url: https://podcamp.de/2016-2/
 
 organizers:

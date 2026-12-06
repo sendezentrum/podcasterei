@@ -2,7 +2,7 @@
 type: talk
 name: Das Lab, Podcasts und Podcasting beim Deutschlandradio
 url: https://www.youtube.com/watch?v=-kGvLMnDel0
-date: November 2015
+date: 2015-11
 event: "[[PPW15b]]"
 speakers: []
 video: "https://www.youtube.com/watch?v=-kGvLMnDel0"

@@ -2,7 +2,7 @@
 type: talk
 name: Wie mein Podcast mein Leben veränderte
 url: https://media.ccc.de/v/subscribe10-22-wie-mein-podcast-mein-leben-vernderte
-date: März 2019
+date: 2019-03
 event: "[[Subscribe 10]]"
 speakers:
   - Fabian A. Scherschel

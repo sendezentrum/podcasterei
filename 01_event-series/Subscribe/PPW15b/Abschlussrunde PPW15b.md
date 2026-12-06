@@ -2,7 +2,7 @@
 type: talk
 name: Abschlussrunde PPW15b
 url: https://www.youtube.com/watch?v=9csrSv3DJ_U
-date: November 2015
+date: 2015-11
 event: "[[PPW15b]]"
 speakers: []
 video: "https://www.youtube.com/watch?v=9csrSv3DJ_U"

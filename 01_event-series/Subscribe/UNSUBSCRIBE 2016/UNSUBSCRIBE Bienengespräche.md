@@ -2,7 +2,7 @@
 type: talk
 name: "UNSUBSCRIBE: Bienengespräche"
 url: https://www.youtube.com/watch?v=I8vX1JbzNjg
-date: Juni 2016
+date: 2016-06
 event: "[[UNSUBSCRIBE 2016]]"
 speakers:
   - Lothar Bodingbauer

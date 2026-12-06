@@ -3,7 +3,7 @@ type: Event
 name: 2. Podlove Podcaster Workshop (PPW13b)
 url: https://metaebene.me/blog/2013/09/07/2-podlove-podcaster-workshop-am-26-27-oktober-2013/
 schedule_url: https://frab.sendegate.de/de/ppw13b/public/schedule
-date: November 2013
+date: 2013-10-26/2013-10-27
 edition: 2
 location: Berlin
 

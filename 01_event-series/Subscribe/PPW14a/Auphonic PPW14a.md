@@ -2,7 +2,7 @@
 type: talk
 name: Auphonic PPW14a
 url: https://www.youtube.com/watch?v=oPz0YoN280A
-date: Mai 2014
+date: 2014-05
 event: "[[PPW14a]]"
 speakers:
   - "[[Georg Holzmann]]"

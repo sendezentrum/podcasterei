@@ -1,8 +1,7 @@
 ---
 type: Event
 name:
-start:
-end:
+date:
 url:
 
 organizers:

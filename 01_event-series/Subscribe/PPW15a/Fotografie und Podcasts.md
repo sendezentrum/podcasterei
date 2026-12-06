@@ -2,7 +2,7 @@
 type: talk
 name: Fotografie und Podcasts
 url: https://www.youtube.com/watch?v=R5Y_6OXFqB0
-date: Mai 2015
+date: 2015-05
 event: "[[PPW15a]]"
 speakers: []
 video: "https://www.youtube.com/watch?v=R5Y_6OXFqB0"

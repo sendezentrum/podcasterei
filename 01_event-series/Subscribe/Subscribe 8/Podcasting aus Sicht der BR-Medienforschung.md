@@ -2,7 +2,7 @@
 type: talk
 name: Podcasting aus Sicht der BR-Medienforschung
 url: https://www.youtube.com/watch?v=0Dl-nN8jCE0
-date: Oktober 2016
+date: 2016-10
 event: "[[Subscribe 8]]"
 speakers:
   - Birgit van Eimeren

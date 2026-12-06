@@ -1,8 +1,8 @@
 ---
 type: Talk or Workshop or …
 name:
-start:
-end:
+date:
+duration:
 url:
 partOf: <Link zur Konferenz/Event/… auf dem diese Session gehalten wurde>
 

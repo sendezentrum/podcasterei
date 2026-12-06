@@ -2,7 +2,7 @@
 type: Event
 name: SUBSCRIBE 10
 url: https://das-sendezentrum.de/subscribe/sub10
-date: März 2019
+date: 2019-03-22/2019-03-24
 edition: 10
 where: Köln
 

@@ -2,7 +2,7 @@
 type: talk
 name: "Tim Pritlove: Die dritte Welle"
 url: https://www.youtube.com/watch?v=bYwDm1KnJSs
-date: Oktober 2017
+date: 2017-10
 event: "[[Subscribe 9]]"
 speakers:
   - "[[Tim Pritlove]]"

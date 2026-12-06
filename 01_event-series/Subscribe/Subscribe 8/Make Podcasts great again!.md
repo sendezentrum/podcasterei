@@ -2,7 +2,7 @@
 type: talk
 name: Make Podcasts great again!
 url: https://www.youtube.com/watch?v=-afC9x-JeVA
-date: Oktober 2016
+date: 2016-10
 event: "[[Subscribe 8]]"
 speakers: []
 video: "https://www.youtube.com/watch?v=-afC9x-JeVA"

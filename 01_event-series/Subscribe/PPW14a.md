@@ -3,7 +3,7 @@ type: Event
 name: 3. Podlove Podcaster Workshop (PPW14a)
 url: http://metaebene.me/blog/2014/03/01/3-podlove-podcaster-workshop-am-3-4-mai-2014/
 schedule_url: https://frab.sendegate.de/de/ppw14a/public/schedule
-date: Mai 2014
+date: 2014-05-03/2014-05-04
 edition: 3
 
 organizers:

@@ -2,7 +2,7 @@
 type: talk
 name: "Lothar Bodingbauer: Featurebau"
 url: https://www.youtube.com/watch?v=xlWecoJmLow
-date: Oktober 2017
+date: 2017-10
 event: "[[Subscribe 9]]"
 speakers:
   - Lothar Bodingbauer

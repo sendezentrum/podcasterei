@@ -2,7 +2,7 @@
 type: talk
 name: Der Klang der Worte
 url: https://www.youtube.com/watch?v=8_mIKFXG3jg
-date: Mai 2015
+date: 2015-05
 event: "[[PPW15a]]"
 speakers: []
 video: "https://www.youtube.com/watch?v=8_mIKFXG3jg"

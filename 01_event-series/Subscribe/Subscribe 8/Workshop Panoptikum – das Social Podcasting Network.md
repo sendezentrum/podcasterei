@@ -2,7 +2,7 @@
 type: talk
 name: "Workshop: Panoptikum – das Social Podcasting Network"
 url: https://www.youtube.com/watch?v=VAglItKATug
-date: Oktober 2016
+date: 2016-10
 event: "[[Subscribe 8]]"
 speakers: []
 video: "https://www.youtube.com/watch?v=VAglItKATug"

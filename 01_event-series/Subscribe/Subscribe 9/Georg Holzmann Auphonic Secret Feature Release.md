@@ -2,7 +2,7 @@
 type: talk
 name: "Georg Holzmann: Auphonic Secret Feature Release"
 url: https://www.youtube.com/watch?v=7Oho2RbLk0k
-date: Oktober 2017
+date: 2017-10
 event: "[[Subscribe 9]]"
 speakers:
   - "[[Georg Holzmann]]"

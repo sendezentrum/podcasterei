@@ -2,8 +2,7 @@
 type: Event
 name: Podcamp 2019
 edition: 4
-start: 2019-03-30
-end: 2019-03-31
+date: 2019-03-30/2019-03-31
 url: https://podcamp.de/2019-2/
 
 organizers:

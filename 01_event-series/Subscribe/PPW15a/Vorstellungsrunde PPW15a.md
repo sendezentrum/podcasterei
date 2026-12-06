@@ -2,7 +2,7 @@
 type: talk
 name: Vorstellungsrunde PPW15a
 url: https://www.youtube.com/watch?v=e9RtqfgWEls
-date: Mai 2015
+date: 2015-05
 event: "[[PPW15a]]"
 speakers: []
 video: "https://www.youtube.com/watch?v=e9RtqfgWEls"

@@ -2,7 +2,7 @@
 type: talk
 name: "Diskussionsrunde: 5hoch3"
 url: https://www.youtube.com/watch?v=GqmedzFZSAA
-date: November 2014
+date: 2014-11
 event: "[[PPW14b]]"
 speakers: []
 video: "https://www.youtube.com/watch?v=GqmedzFZSAA"
