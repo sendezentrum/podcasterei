@@ -2,8 +2,7 @@
 type: Event
 name: So Many Voices 2024
 edition: 1
-start: 2024-11-22
-end: 2024-11-23
+date: 2024-11-22/2024-11-23
 where: München
 url: https://somanyvoices.de/programm-24/
 schedule_url: https://somanyvoices.de/programm-24/

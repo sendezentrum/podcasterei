@@ -36,5 +36,6 @@ In der Podcast-Branche herrscht viel Konkurrenzdruck. Doch was passiert, wenn wi
 
 ### Erwähnte Podcasts und Organisationen
 
+- Podcast: [Rice and Shine (ZEIT ONLINE)](https://podcasts.apple.com/de/podcast/rice-and-shine/id1349871677)
 - [Munich International Stone Center for Inequality Research (ISI München), Unterstützer der Session](https://www.isi-munich.de/)
 - [Kitt Kollektiv](https://www.kittkollektiv.de/)

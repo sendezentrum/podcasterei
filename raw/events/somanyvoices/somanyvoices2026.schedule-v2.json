@@ -42,7 +42,7 @@
           "guid": "a9a266a8-063c-58c1-a8dd-d890bae8f95d",
           "type": "workshop",
           "features": {
-            "recording": "not_recorded_by_default"
+            "recording": "record_by_default"
           }
         },
         {
@@ -408,7 +408,7 @@
                 ],
                 "url": "https://somanyvoices.de/programm-26/regionalpodcasts/",
                 "end": "2026-11-20T15:45:00+01:00",
-                "do_not_record": true,
+                "do_not_record": false,
                 "do_not_stream": true,
                 "links": [
                   {
@@ -465,7 +465,7 @@
                 ],
                 "url": "https://somanyvoices.de/programm-26/boom-nische-oder-business/",
                 "end": "2026-11-20T17:15:00+01:00",
-                "do_not_record": true,
+                "do_not_record": false,
                 "do_not_stream": true,
                 "links": [
                   {
@@ -522,7 +522,7 @@
                 ],
                 "url": "https://somanyvoices.de/programm-26/triggerwarnung/",
                 "end": "2026-11-20T18:15:00+01:00",
-                "do_not_record": true,
+                "do_not_record": false,
                 "do_not_stream": true,
                 "links": [
                   {
@@ -1041,7 +1041,7 @@
                 ],
                 "url": "https://somanyvoices.de/programm-26/was-weiss-dein-podcast-archiv/",
                 "end": "2026-11-21T10:45:00+01:00",
-                "do_not_record": true,
+                "do_not_record": false,
                 "do_not_stream": true,
                 "links": [
                   {
@@ -1092,7 +1092,7 @@
                 ],
                 "url": "https://somanyvoices.de/programm-26/linkedin-fuer-podcasterinnen/",
                 "end": "2026-11-21T11:45:00+01:00",
-                "do_not_record": true,
+                "do_not_record": false,
                 "do_not_stream": true,
                 "links": [
                   {
@@ -1143,7 +1143,7 @@
                 ],
                 "url": "https://somanyvoices.de/programm-26/problematische-maenner-kult/",
                 "end": "2026-11-21T12:45:00+01:00",
-                "do_not_record": true,
+                "do_not_record": false,
                 "do_not_stream": true,
                 "links": [
                   {
@@ -1183,7 +1183,7 @@
                 ],
                 "url": "https://somanyvoices.de/programm-26/der-schlechteste-podcast-sound/",
                 "end": "2026-11-21T14:15:00+01:00",
-                "do_not_record": true,
+                "do_not_record": false,
                 "do_not_stream": true,
                 "links": [
                   {

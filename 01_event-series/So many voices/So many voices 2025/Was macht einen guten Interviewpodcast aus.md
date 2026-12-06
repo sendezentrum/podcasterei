@@ -28,5 +28,6 @@ Wann wird ein Interview zum echten Hörerlebnis? Wie entstehen besondere Momente
 
 ### Erwähnte Podcasts und Organisationen
 
+- Podcast: [Politik mit Anne Will](https://podcasts.apple.com/de/podcast/politik-mit-anne-will/id1740744367)
 - Podcast: [Deutschland3000 mit Eva Schulz](https://podcasts.apple.com/de/podcast/deutschland3000-mit-eva-schulz/id1460129996)
 - [Deutschland3000 auf Instagram](https://www.instagram.com/deutschland3000/)

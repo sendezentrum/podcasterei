@@ -28,6 +28,7 @@ Schaut man sich die erfolgreichsten Podcasts 2023 auf Spotify an, sticht „Wiss
 
 ### Erwähnte Podcasts und Organisationen
 
+- Podcast: [PUR+ Wissendrin mit Eric (ZDF)](https://podcasts.apple.com/de/podcast/pur-wissendrin-mit-eric/id1688397616)
 - Podcast: [Wissen Weekly](https://podcasts.apple.com/de/podcast/wissen-weekly/id1766913806)
 - Podcast: [1000 erste Dates](https://podcasts.apple.com/de/podcast/1000-erste-dates/id1553443581)
 - Podcast: [Unboxed – Storys ans Licht gebracht](https://podcasts.apple.com/de/podcast/unboxed-storys-ans-licht-gebracht/id1509235576)

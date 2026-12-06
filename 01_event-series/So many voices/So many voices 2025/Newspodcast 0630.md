@@ -25,3 +25,7 @@ Nahost, Ukraine-Krieg, Klimakrise und Inflation. Viele junge Menschen sagen von 
 
 - [somanyvoices.de: Newspodcast 0630](https://somanyvoices.de/programm-25/newspodcast-0630/)
 - [Programm So Many Voices 2025](https://somanyvoices.de/programm-25/)
+
+### Erwähnte Podcasts und Organisationen
+
+- Podcast: [0630 – der News-Podcast (funk/WDR)](https://www.ardsounds.de/sendung/0630-der-news-podcast/urn:ard:show:6ee1f347f4e3de26/)

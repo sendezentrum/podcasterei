@@ -2,8 +2,7 @@
 type: Event
 name: So Many Voices 2026
 edition: 3
-start: 2026-11-20
-end: 2026-11-21
+date: 2026-11-20/2026-11-21
 where: München
 url: https://somanyvoices.de/programm-26/
 schedule_url: https://somanyvoices.de/programm-26/

@@ -2,8 +2,7 @@
 type: Event
 name: So Many Voices 2025
 edition: 2
-start: 2025-11-21
-end: 2025-11-22
+date: 2025-11-21/2025-11-22
 where: München
 url: https://somanyvoices.de/programm-25/
 schedule_url: https://somanyvoices.de/programm-25/

@@ -31,5 +31,6 @@ Eine Keynote für alle, die Podcasts nicht nur hören, sondern weiterdenken woll
 
 ### Erwähnte Podcasts und Organisationen
 
+- Podcast: [Jeannes Varieté](https://podcasts.apple.com/de/podcast/jeannes-variete/id1275059448)
 - [OH WOW Creative Content](https://www.ohwow.eu/)
 - [OH WOW auf Instagram](https://www.instagram.com/ohwow_eu/)

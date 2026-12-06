@@ -42,6 +42,7 @@ Beispiele aus der Session: [[DAZWISCHEN]], der Sachsen-Anhalt-Podcast von [[dete
 
 ### Erwähnte Podcasts und Organisationen
 
+- Podcast: [Kipppunkt Ost](https://podcasts.apple.com/de/podcast/kipppunkt-ost/id1895248922)
 - Podcast: [DAZWISCHEN Der Sachsen-Anhalt-Podcast](https://podcasts.apple.com/de/podcast/dazwischen-der-sachsen-anhalt-podcast/id1886418094)
 - [KipppunktOst – Wie der Osten die Demokratie entscheidet](https://kipppunktost.de/)
 - [gegenuns.de (Webdokumentation)](https://gegenuns.de/)

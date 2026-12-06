@@ -31,4 +31,5 @@ Journalist*innen of Color und mit Migrations- und Fluchtgeschichte erleben regel
 
 ### Erwähnte Podcasts und Organisationen
 
+- Podcast: [Rice and Shine (ZEIT ONLINE)](https://podcasts.apple.com/de/podcast/rice-and-shine/id1349871677)
 - Podcast: [Azizam - Die Revolution meiner Mama](https://podcasts.apple.com/de/podcast/azizam-die-revolution-meiner-mama/id1835453061)
