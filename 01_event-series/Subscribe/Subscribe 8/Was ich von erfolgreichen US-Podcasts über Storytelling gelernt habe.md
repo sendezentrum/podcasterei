@@ -2,7 +2,7 @@
 type: talk
 name: Was ich von erfolgreichen US-Podcasts über Storytelling gelernt habe
 url: https://www.youtube.com/watch?v=j7OZxw916l8
-date: Oktober 2016
+date: 2016-10
 event: "[[Subscribe 8]]"
 speakers: []
 video: "https://www.youtube.com/watch?v=j7OZxw916l8"

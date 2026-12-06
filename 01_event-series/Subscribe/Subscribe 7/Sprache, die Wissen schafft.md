@@ -2,7 +2,7 @@
 type: talk
 name: Sprache, die Wissen schafft
 url: https://www.youtube.com/watch?v=-mzXY3nYOaU
-date: Mai 2016
+date: 2016-05
 event: "[[Subscribe 7]]"
 speakers:
   - Melanie Bartos

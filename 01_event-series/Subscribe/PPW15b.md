@@ -3,7 +3,7 @@ type: Event
 name: 6. Podlove Podcaster Workshop (PPW15b)
 url: https://sendegate.de/c/community/ppw15b/44
 schedule_url: https://frab.sendegate.de/de/ppw15b/public/schedule
-date: November 2015
+date: 2015-11-13/2015-11-15
 edition: 6
 location: Wikimedia Deutschland, Berlin
 

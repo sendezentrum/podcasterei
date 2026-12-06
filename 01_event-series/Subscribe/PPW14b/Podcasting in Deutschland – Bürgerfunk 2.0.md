@@ -1,7 +1,7 @@
 ---
 type: talk
 name: Podcasting in Deutschland – Bürgerfunk 2.0?
-date: November 2014
+date: 2014-11
 event: "[[PPW14b]]"
 speakers: []
 video: "https://www.youtube.com/watch?v=0tON8HmMz3Q"

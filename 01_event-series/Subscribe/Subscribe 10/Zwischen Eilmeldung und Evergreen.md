@@ -2,7 +2,7 @@
 type: talk
 name: Zwischen Eilmeldung und Evergreen
 url: https://media.ccc.de/v/subscribe10-63-zwischen-eilmeldung-und-evergreen-wie-bildet-man-aktuelle-themen-und-diskussionen-im-podcast-ab-samstag-
-date: März 2019
+date: 2019-03
 event: "[[Subscribe 10]]"
 speakers:
   - Sarah Zerback

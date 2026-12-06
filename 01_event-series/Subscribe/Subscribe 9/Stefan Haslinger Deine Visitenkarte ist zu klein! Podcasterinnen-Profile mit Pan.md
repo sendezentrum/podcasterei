@@ -2,7 +2,7 @@
 type: talk
 name: "Stefan Haslinger: Deine Visitenkarte ist zu klein! Podcaster:innen-Profile mit Panoptikum"
 url: https://www.youtube.com/watch?v=btZcOEppi4E
-date: Oktober 2017
+date: 2017-10
 event: "[[Subscribe 9]]"
 speakers:
   - Stefan Haslinger

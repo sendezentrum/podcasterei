@@ -2,7 +2,7 @@
 type: talk
 name: fyyd
 url: https://www.youtube.com/watch?v=mRfsOlWRrjY
-date: Oktober 2016
+date: 2016-10
 event: "[[Subscribe 8]]"
 speakers:
   - "[[Christian Bednarek]]"

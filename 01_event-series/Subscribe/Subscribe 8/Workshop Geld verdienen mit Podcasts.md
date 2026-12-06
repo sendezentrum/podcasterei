@@ -2,7 +2,7 @@
 type: talk
 name: "Workshop: Geld verdienen mit Podcasts"
 url: https://www.youtube.com/watch?v=Pa89ayKLKG0
-date: Oktober 2016
+date: 2016-10
 event: "[[Subscribe 8]]"
 speakers: []
 video: "https://www.youtube.com/watch?v=Pa89ayKLKG0"

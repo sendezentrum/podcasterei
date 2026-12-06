@@ -2,7 +2,7 @@
 type: talk
 name: Das Podlove-Universum
 url: https://www.youtube.com/watch?v=agiayo7c2Gw
-date: Oktober 2016
+date: 2016-10
 event: "[[Subscribe 8]]"
 speakers:
   - "[[Tim Pritlove]]"

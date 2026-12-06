@@ -2,7 +2,7 @@
 type: talk
 name: "UNSUBSCRIBE: Podcasting Infrastruktur"
 url: https://www.youtube.com/watch?v=s19wvVSA2C8
-date: Juni 2016
+date: 2016-06
 event: "[[UNSUBSCRIBE 2016]]"
 speakers:
   - "[[Tim Pritlove]]"

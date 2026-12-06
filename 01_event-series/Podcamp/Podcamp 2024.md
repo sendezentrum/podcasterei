@@ -2,8 +2,7 @@
 type: Event
 name: Podcamp 2024
 edition: 6
-start: 2024-03
-end:
+date: 2024-03
 url: https://podcamp.de/teilnehmende-2024/
 
 organizers:

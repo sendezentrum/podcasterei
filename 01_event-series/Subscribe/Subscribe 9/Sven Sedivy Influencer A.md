@@ -2,7 +2,7 @@
 type: talk
 name: "Sven Sedivy: Influencer A"
 url: https://www.youtube.com/watch?v=UYVxc2OShUA
-date: Oktober 2017
+date: 2017-10
 event: "[[Subscribe 9]]"
 speakers:
   - Sven Sedivy

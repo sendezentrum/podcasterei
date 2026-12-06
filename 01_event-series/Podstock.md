@@ -2,7 +2,7 @@
 type: EventSeries
 name: Podstock
 url: https://www.podstock.de/
-date: 2014-01-01 bis heute
+inception: 2014
 
 audience:
   - "[[Podcaster:innen]]"

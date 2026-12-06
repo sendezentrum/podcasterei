@@ -2,7 +2,7 @@
 type: talk
 name: "Workshop: Corporate Podcasting – Einsatzszenarien und Herausforderungen"
 url: https://www.youtube.com/watch?v=dJGUsBYU_Ow
-date: Oktober 2016
+date: 2016-10
 event: "[[Subscribe 8]]"
 speakers:
   - "[[Simon Dückert]]"

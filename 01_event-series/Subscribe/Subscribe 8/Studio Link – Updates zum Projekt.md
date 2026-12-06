@@ -2,7 +2,7 @@
 type: talk
 name: Studio Link – Updates zum Projekt
 url: https://www.youtube.com/watch?v=s2uLOuO6zn0
-date: Oktober 2016
+date: 2016-10
 event: "[[Subscribe 8]]"
 speakers:
   - "[[Sebastian Reimers]]"

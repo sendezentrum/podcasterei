@@ -2,7 +2,7 @@
 type: talk
 name: Auphonic
 url: https://www.youtube.com/watch?v=9Fw0u7jCyGY
-date: November 2015
+date: 2015-11
 event: "[[PPW15b]]"
 speakers:
   - "[[Georg Holzmann]]"

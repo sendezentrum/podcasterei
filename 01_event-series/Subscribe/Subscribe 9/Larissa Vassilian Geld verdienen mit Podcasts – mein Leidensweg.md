@@ -2,7 +2,7 @@
 type: talk
 name: "Larissa Vassilian: Geld verdienen mit Podcasts – mein Leidensweg"
 url: https://www.youtube.com/watch?v=J8LUTF5mFco
-date: Oktober 2017
+date: 2017-10
 event: "[[Subscribe 9]]"
 speakers:
   - Larissa Vassilian

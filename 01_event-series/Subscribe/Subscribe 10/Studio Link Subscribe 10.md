@@ -2,7 +2,7 @@
 type: talk
 name: Studio Link
 url: https://media.ccc.de/v/subscribe10-5-studio-link
-date: März 2019
+date: 2019-03
 event: "[[Subscribe 10]]"
 speakers:
   - "Sebastian Reimers"

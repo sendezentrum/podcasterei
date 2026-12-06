@@ -2,7 +2,7 @@
 type: talk
 name: Podlove State of the Union
 url: https://www.youtube.com/watch?v=BSnKtaw4dlI
-date: November 2015
+date: 2015-11
 event: "[[PPW15b]]"
 speakers:
   - "[[Tim Pritlove]]"

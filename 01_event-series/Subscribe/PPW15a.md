@@ -3,7 +3,7 @@ type: Event
 name: 5. Podlove Podcaster Workshop (PPW15a)
 url: https://metaebene.me/blog/2015/03/27/5-podlove-podcaster-workshop-in-berlin-am-1-3-mai-2015-ppw15a/
 schedule_url: https://frab.sendegate.de/de/ppw15a/public/schedule
-date: Mai 2015
+date: 2015-05-01/2015-05-03
 edition: 5
 location: Berlin
 

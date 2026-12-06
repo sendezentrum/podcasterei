@@ -2,7 +2,10 @@
 type: Event
 name: SUBSCRIBE 11
 url: https://das-sendezentrum.de/subscribe/sub11
-date: Oktober 2024
+schedule_url: https://pretalx.c3voc.de/subscribe11/schedule/export/schedule.xml
+schedule_xml: raw/events/subscribe/subscribe11.schedule.xml
+schedule_json: raw/events/subscribe/subscribe11.schedule.json
+date: 2024-10-18/2024-10-20
 edition: 11
 where: Berlin
 

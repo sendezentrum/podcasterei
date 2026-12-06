@@ -2,7 +2,7 @@
 type: talk
 name: Hörsuppe
 url: https://www.youtube.com/watch?v=qlYhiNWBU-g
-date: November 2015
+date: 2015-11
 event: "[[PPW15b]]"
 speakers: []
 video: "https://www.youtube.com/watch?v=qlYhiNWBU-g"

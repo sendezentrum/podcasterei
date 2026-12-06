@@ -2,7 +2,7 @@
 type: talk
 name: Ist das denn noch Radio?
 url: https://www.youtube.com/watch?v=oXbTRIuu2E8
-date: Oktober 2016
+date: 2016-10
 event: "[[Subscribe 8]]"
 speakers: []
 video: "https://www.youtube.com/watch?v=oXbTRIuu2E8"

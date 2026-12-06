@@ -2,7 +2,7 @@
 type: talk
 name: Programmstart mit Vorstellungsrunde PPW14b
 url: https://www.youtube.com/watch?v=ri5TGw5xQCo
-date: November 2014
+date: 2014-11
 event: "[[PPW14b]]"
 speakers: []
 video: "https://www.youtube.com/watch?v=ri5TGw5xQCo"

@@ -2,8 +2,7 @@
 type: Event
 name: Podcamp 2017
 edition: 2
-start: 2017
-end:
+date: 2017
 url: https://podcamp.de/2017-2/
 
 organizers:

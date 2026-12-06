@@ -2,7 +2,7 @@
 type: Event
 name: re:publica 26
 url: https://re-publica.com/de
-date: Mai 2026
+date: 2026-05-18/2026-05-20
 location: STATION Berlin
 
 orgs:

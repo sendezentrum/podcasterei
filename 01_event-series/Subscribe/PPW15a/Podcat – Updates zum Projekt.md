@@ -2,7 +2,7 @@
 type: talk
 name: Podcat – Updates zum Projekt
 url: https://www.youtube.com/watch?v=TlABmZ6cfN4
-date: Mai 2015
+date: 2015-05
 event: "[[PPW15a]]"
 speakers: []
 video: "https://www.youtube.com/watch?v=TlABmZ6cfN4"

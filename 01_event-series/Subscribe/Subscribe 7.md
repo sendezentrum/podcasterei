@@ -2,7 +2,7 @@
 type: Event
 name: SUBSCRIBE 7
 url: https://das-sendezentrum.de/subscribe/sub7
-date: Mai 2016
+date: 2016-05-06/2016-05-08
 edition: 7
 where: Berlin
 

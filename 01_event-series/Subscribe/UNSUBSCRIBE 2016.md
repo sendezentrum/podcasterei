@@ -3,8 +3,6 @@ type: Event
 name: UNSUBSCRIBE 2016
 url: https://das-sendezentrum.de/unsubscribe/
 date: 2016-06-04
-start: 2016-06-04
-end: 2016-06-04
 location: Sektor 5, Wien
 
 organizers:

@@ -2,7 +2,7 @@
 type: Event
 name: SUBSCRIBE 8
 url: https://das-sendezentrum.de/subscribe/sub8
-date: Oktober 2016
+date: 2016-10-14/2016-10-16
 edition: 8
 where: München
 

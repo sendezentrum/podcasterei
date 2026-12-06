@@ -2,7 +2,7 @@
 type: talk
 name: Studio Link Reloaded
 url: https://www.youtube.com/watch?v=gBnkXJbaUuE
-date: November 2015
+date: 2015-11
 event: "[[PPW15b]]"
 speakers:
   - "[[Sebastian Reimers]]"

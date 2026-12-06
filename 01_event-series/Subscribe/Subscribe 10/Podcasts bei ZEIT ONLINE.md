@@ -2,7 +2,7 @@
 type: talk
 name: Podcasts bei ZEIT ONLINE
 url: https://media.ccc.de/v/subscribe10-29-podcasts-bei-zeit-online
-date: März 2019
+date: 2019-03
 event: "[[Subscribe 10]]"
 speakers:
   - Mounia Meiborg

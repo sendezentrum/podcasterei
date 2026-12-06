@@ -2,7 +2,7 @@
 type: talk
 name: Podlove State of the Union PPW14a
 url: https://www.youtube.com/watch?v=oS5A8MpRgKQ
-date: Mai 2014
+date: 2014-05
 event: "[[PPW14a]]"
 speakers:
   - "[[Tim Pritlove]]"

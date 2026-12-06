@@ -2,7 +2,7 @@
 type: talk
 name: Zwei Männer unterhalten sich
 url: https://media.ccc.de/v/subscribe10-34--zwei-mnner-unterhalten-sich-
-date: März 2019
+date: 2019-03
 event: "[[Subscribe 10]]"
 speakers:
   - hauseins

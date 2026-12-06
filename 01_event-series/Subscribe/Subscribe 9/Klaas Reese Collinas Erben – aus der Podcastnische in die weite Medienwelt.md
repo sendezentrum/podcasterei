@@ -2,7 +2,7 @@
 type: talk
 name: "Klaas Reese: Collinas Erben – aus der Podcastnische in die weite Medienwelt"
 url: https://www.youtube.com/watch?v=vYZCw6NeKVU
-date: Oktober 2017
+date: 2017-10
 event: "[[Subscribe 9]]"
 speakers:
   - Klaas Reese

@@ -2,7 +2,7 @@
 type: talk
 name: Begrüßung
 url: https://media.ccc.de/v/subscribe10-65-begrung
-date: März 2019
+date: 2019-03
 event: "[[Subscribe 10]]"
 speakers:
   - Klaudia Zotzmann-Koch

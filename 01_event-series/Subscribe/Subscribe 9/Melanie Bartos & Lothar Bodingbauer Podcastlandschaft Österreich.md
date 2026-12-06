@@ -2,7 +2,7 @@
 type: talk
 name: "Melanie Bartos & Lothar Bodingbauer: Podcastlandschaft Österreich"
 url: https://www.youtube.com/watch?v=vO5sNoVa9ns
-date: Oktober 2017
+date: 2017-10
 event: "[[Subscribe 9]]"
 speakers:
   - Lothar Bodingbauer

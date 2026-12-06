@@ -2,7 +2,7 @@
 type: talk
 name: Bildrechte für Podcaster
 url: https://www.youtube.com/watch?v=-jK7Wd3xR1o
-date: Mai 2015
+date: 2015-05
 event: "[[PPW15a]]"
 speakers: []
 video: "https://www.youtube.com/watch?v=-jK7Wd3xR1o"

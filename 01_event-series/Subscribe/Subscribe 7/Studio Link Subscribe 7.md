@@ -2,7 +2,7 @@
 type: talk
 name: Studio Link
 url: https://www.youtube.com/watch?v=Ny700L_yypo
-date: Mai 2016
+date: 2016-05
 event: "[[Subscribe 7]]"
 speakers:
   - "[[Sebastian Reimers]]"

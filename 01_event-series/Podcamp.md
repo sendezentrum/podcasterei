@@ -2,7 +2,7 @@
 type: EventSeries
 name: Podcamp
 url: https://podcamp.de
-date: seit 2016 (jährlich, NRW)
+inception: 2016
 
 organizer:
   - "[[PodcastVerein e.V.]]"

@@ -2,7 +2,7 @@
 type: talk
 name: Begrüßung PPW15a
 url: https://www.youtube.com/watch?v=LHUrvLOQbKI
-date: Mai 2015
+date: 2015-05
 event: "[[PPW15a]]"
 speakers:
   - "[[Tim Pritlove]]"

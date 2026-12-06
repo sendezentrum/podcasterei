@@ -2,7 +2,7 @@
 type: talk
 name: "More care for your pets: Neues von podCare und Podcat"
 url: https://www.youtube.com/watch?v=-bu4Mry9aOo
-date: November 2015
+date: 2015-11
 event: "[[PPW15b]]"
 speakers: []
 video: "https://www.youtube.com/watch?v=-bu4Mry9aOo"

@@ -2,7 +2,7 @@
 type: talk
 name: Freie Wissenschaft durch Podcasting
 url: https://media.ccc.de/v/subscribe10-56-freie-wissenschaft-durch-podcasting
-date: März 2019
+date: 2019-03
 event: "[[Subscribe 10]]"
 speakers:
   - Michael Karbacher

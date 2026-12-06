@@ -2,8 +2,7 @@
 type: Event
 name: Podcamp 2023
 edition: 5
-start: 2023-03-25
-end: 2023-03-26
+date: 2023-03-25/2023-03-26
 url: https://podcamp.de/2023-2/
 
 organizers:

@@ -2,8 +2,7 @@
 type: Event
 name: Podcamp 2025
 edition: 7
-start: 2025-06-13
-end: 2025-06-14
+date: 2025-06-13/2025-06-14
 url: https://podcamp.de/podcamp-nrw-2025-duesseldorf/
 
 organizers:

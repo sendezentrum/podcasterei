@@ -2,7 +2,7 @@
 type: talk
 name: "Christoph Wolff & Eric Teubert: BR Podcasts – Hinter den Kulissen"
 url: https://www.youtube.com/watch?v=Bem3l_X-x68
-date: Oktober 2017
+date: 2017-10
 event: "[[Subscribe 9]]"
 speakers:
   - "[[Eric Teubert]]"

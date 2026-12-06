@@ -2,7 +2,7 @@
 type: talk
 name: "Florian Meyer-Hawranek: Podcast first?"
 url: https://www.youtube.com/watch?v=2f5wIfkeVec
-date: Oktober 2017
+date: 2017-10
 event: "[[Subscribe 9]]"
 speakers:
   - Florian Meyer-Hawranek
