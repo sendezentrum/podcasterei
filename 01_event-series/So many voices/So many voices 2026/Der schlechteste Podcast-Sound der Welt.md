@@ -10,6 +10,7 @@ event: "[[So many voices 2026]]"
 guid: 438811d1-4012-5038-b3c8-86252b1b9c5c
 speakers:
   - "[[Christoph Grasser]]"
+recording: https://steady.page/2b808568-1645-4572-823a-188c4ef8a4f6/posts/c7836478-0fa7-4187-b497-df5a2a787f8e
 source: community
 checked: false
 ---
@@ -22,5 +23,6 @@ Ungleich laute Stimmen, Raumhall, Hintergrundrauschen, Ähms, Räusperer und qu�
 
 ## Quellen / Hinweise
 
+- [Mitschnitt auf Steady](https://steady.page/2b808568-1645-4572-823a-188c4ef8a4f6/posts/c7836478-0fa7-4187-b497-df5a2a787f8e) – für Inhaber:innen des Digitaltickets, abrufbar bis Ende September 2027
 - [somanyvoices.de: Der schlechteste Podcast-Sound der Welt](https://somanyvoices.de/programm-26/der-schlechteste-podcast-sound/)
 - [Programm So Many Voices 2026](https://somanyvoices.de/programm-26/)

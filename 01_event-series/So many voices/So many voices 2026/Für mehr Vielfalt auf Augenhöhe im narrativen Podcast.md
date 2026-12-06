@@ -12,6 +12,7 @@ speakers:
   - "[[Aida Amini]]"
   - "[[Linh Tran]]"
   - "[[Omeima Garci]]"
+recording: https://steady.page/2b808568-1645-4572-823a-188c4ef8a4f6/posts/f3a29177-ba25-4999-ad20-8cf910ce8390
 source: community
 checked: false
 ---
@@ -24,6 +25,7 @@ Journalist*innen of Color und mit Migrations- und Fluchtgeschichte erleben regel
 
 ## Quellen / Hinweise
 
+- [Mitschnitt auf Steady](https://steady.page/2b808568-1645-4572-823a-188c4ef8a4f6/posts/f3a29177-ba25-4999-ad20-8cf910ce8390) – für Inhaber:innen des Digitaltickets, abrufbar bis Ende September 2027
 - [somanyvoices.de: Für mehr Vielfalt auf Augenhöhe im narrativen Podcast](https://somanyvoices.de/programm-26/fur-mehr-vielfalt/)
 - [Programm So Many Voices 2026](https://somanyvoices.de/programm-26/)
 

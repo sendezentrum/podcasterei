@@ -10,6 +10,7 @@ event: "[[So many voices 2026]]"
 guid: 16b6ef5d-44fc-5da5-9456-0b2cd4914b7a
 speakers:
   - "[[Lea Utz]]"
+recording: https://steady.page/2b808568-1645-4572-823a-188c4ef8a4f6/posts/cd1b8659-1525-4284-bb04-186eb74c4e61
 source: community
 checked: false
 ---
@@ -22,6 +23,7 @@ In den Einstieg stecken wir oft viel Zeit, aber wie geht eigentlich ein guter Sc
 
 ## Quellen / Hinweise
 
+- [Mitschnitt auf Steady](https://steady.page/2b808568-1645-4572-823a-188c4ef8a4f6/posts/cd1b8659-1525-4284-bb04-186eb74c4e61) – für Inhaber:innen des Digitaltickets, abrufbar bis Ende September 2027
 - [somanyvoices.de: Ende gut, alles gut?](https://somanyvoices.de/programm-26/ende-gut-alles-gut/)
 - [Programm So Many Voices 2026](https://somanyvoices.de/programm-26/)
 

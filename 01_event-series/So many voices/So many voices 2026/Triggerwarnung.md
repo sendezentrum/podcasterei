@@ -12,6 +12,7 @@ speakers:
   - "[[Antonia Fischer]]"
   - "[[Kassra Zargaran]]"
   - "[[Sandra Sperber]]"
+recording: https://steady.page/2b808568-1645-4572-823a-188c4ef8a4f6/posts/ac84cd4a-4b08-42ff-ab6e-5c2920993e95
 source: community
 checked: false
 ---
@@ -24,6 +25,7 @@ Wenn Verbrechen zum Podcaststoff werden, stehen wir vor sensiblen Fragen: Wo sin
 
 ## Quellen / Hinweise
 
+- [Mitschnitt auf Steady](https://steady.page/2b808568-1645-4572-823a-188c4ef8a4f6/posts/ac84cd4a-4b08-42ff-ab6e-5c2920993e95) – für Inhaber:innen des Digitaltickets, abrufbar bis Ende September 2027
 - [somanyvoices.de: Triggerwarnung](https://somanyvoices.de/programm-26/triggerwarnung/)
 - [Programm So Many Voices 2026](https://somanyvoices.de/programm-26/)
 

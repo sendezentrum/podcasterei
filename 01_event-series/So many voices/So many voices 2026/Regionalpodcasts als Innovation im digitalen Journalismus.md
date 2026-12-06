@@ -17,6 +17,7 @@ podcasts:
   - "[[DAZWISCHEN]]"
 orgs:
   - "[[detektor.fm]]"
+recording: https://steady.page/2b808568-1645-4572-823a-188c4ef8a4f6/posts/ca71ff63-7363-46f5-9a9e-c91b3be9b0a5
 source: community
 checked: false
 ---
@@ -33,6 +34,7 @@ Beispiele aus der Session: [[DAZWISCHEN]], der Sachsen-Anhalt-Podcast von [[dete
 
 ## Quellen / Hinweise
 
+- [Mitschnitt auf Steady](https://steady.page/2b808568-1645-4572-823a-188c4ef8a4f6/posts/ca71ff63-7363-46f5-9a9e-c91b3be9b0a5) – für Inhaber:innen des Digitaltickets, abrufbar bis Ende September 2027
 - [somanyvoices.de: Regionalpodcasts als Innovation im digitalen Journalismus](https://somanyvoices.de/programm-26/regionalpodcasts/)
 - [Programm So Many Voices 2026](https://somanyvoices.de/programm-26/)
 - [DAZWISCHEN – Der Sachsen-Anhalt-Podcast (detektor.fm)](https://detektor.fm/dazwischen-sachsen-anhalt)

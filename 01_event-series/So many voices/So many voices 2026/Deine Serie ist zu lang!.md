@@ -11,6 +11,7 @@ guid: 0ac2cf0c-5b00-5e46-87d4-7914c23a1ec3
 speakers:
   - "[[Amelie Neumann]]"
   - "[[Pamina Rosenthal]]"
+recording: https://steady.page/2b808568-1645-4572-823a-188c4ef8a4f6/posts/a7c9799f-4b37-48c7-a87a-e3238febcd0d
 source: community
 checked: false
 ---
@@ -23,6 +24,7 @@ Hand aufs Herz: Wie oft brecht ihr Podcast-Serien ab oder springt direkt zum End
 
 ## Quellen / Hinweise
 
+- [Mitschnitt auf Steady](https://steady.page/2b808568-1645-4572-823a-188c4ef8a4f6/posts/a7c9799f-4b37-48c7-a87a-e3238febcd0d) – für Inhaber:innen des Digitaltickets, abrufbar bis Ende September 2027
 - [somanyvoices.de: Deine Serie ist zu lang!](https://somanyvoices.de/programm-26/deine-serie-ist-zu-lang/)
 - [Programm So Many Voices 2026](https://somanyvoices.de/programm-26/)
 

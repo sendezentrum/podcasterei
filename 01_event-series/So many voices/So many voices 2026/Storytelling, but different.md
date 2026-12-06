@@ -10,6 +10,7 @@ event: "[[So many voices 2026]]"
 guid: 53925f04-0334-5868-b4bf-200291b514b4
 speakers:
   - "[[Jens Thiele]]"
+recording: https://steady.page/2b808568-1645-4572-823a-188c4ef8a4f6/posts/7897912f-aba3-4550-9ccc-ef7db11fdc65
 source: community
 checked: false
 ---
@@ -22,6 +23,7 @@ Viele narrative Podcasts orientieren sich an denselben erzählerischen Vorbilder
 
 ## Quellen / Hinweise
 
+- [Mitschnitt auf Steady](https://steady.page/2b808568-1645-4572-823a-188c4ef8a4f6/posts/7897912f-aba3-4550-9ccc-ef7db11fdc65) – für Inhaber:innen des Digitaltickets, abrufbar bis Ende September 2027
 - [somanyvoices.de: Storytelling, but different](https://somanyvoices.de/programm-26/storytelling-but-different/)
 - [Programm So Many Voices 2026](https://somanyvoices.de/programm-26/)
 

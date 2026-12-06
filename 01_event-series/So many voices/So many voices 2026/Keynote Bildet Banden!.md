@@ -13,6 +13,7 @@ speakers:
   - "[[Sarah Zaheer]]"
 orgs:
   - "[[Kitt Kollektiv]]"
+recording: https://steady.page/2b808568-1645-4572-823a-188c4ef8a4f6/posts/3773bb4b-2fbc-43a1-91f7-cb4ebe3f8d11
 source: community
 checked: false
 ---
@@ -29,6 +30,7 @@ In der Podcast-Branche herrscht viel Konkurrenzdruck. Doch was passiert, wenn wi
 
 ## Quellen / Hinweise
 
+- [Mitschnitt auf Steady](https://steady.page/2b808568-1645-4572-823a-188c4ef8a4f6/posts/3773bb4b-2fbc-43a1-91f7-cb4ebe3f8d11) – für Inhaber:innen des Digitaltickets, abrufbar bis Ende September 2027
 - [somanyvoices.de: Keynote: Bildet Banden!](https://somanyvoices.de/programm-26/bildet-banden/)
 - [Programm So Many Voices 2026](https://somanyvoices.de/programm-26/)
 

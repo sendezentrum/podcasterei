@@ -11,6 +11,7 @@ guid: 7bf18a5e-8e07-55b0-9e0b-b28035ed4076
 speakers:
   - "[[Christian Bollert]]"
   - "[[Gaby Wasensteiner]]"
+recording: https://steady.page/2b808568-1645-4572-823a-188c4ef8a4f6/posts/1dde6bca-2c30-4893-9d96-dedec0a3e06d
 source: community
 checked: false
 ---
@@ -23,6 +24,7 @@ Podcasts leben von guten Inhalten, spannenden Gästen und einer engagierten Comm
 
 ## Quellen / Hinweise
 
+- [Mitschnitt auf Steady](https://steady.page/2b808568-1645-4572-823a-188c4ef8a4f6/posts/1dde6bca-2c30-4893-9d96-dedec0a3e06d) – für Inhaber:innen des Digitaltickets, abrufbar bis Ende September 2027
 - [somanyvoices.de: LinkedIn für Podcaster*innen](https://somanyvoices.de/programm-26/linkedin-fuer-podcasterinnen/)
 - [Programm So Many Voices 2026](https://somanyvoices.de/programm-26/)
 

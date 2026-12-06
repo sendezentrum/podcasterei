@@ -12,6 +12,7 @@ speakers:
   - "[[Aylin Doğan]]"
   - "[[Dennis Müller]]"
   - "[[Julius Bretzel]]"
+recording: https://steady.page/2b808568-1645-4572-823a-188c4ef8a4f6/posts/1ab6a77f-7ced-48b9-ab68-30fcae59881e
 source: community
 checked: false
 ---
@@ -24,6 +25,7 @@ Doku-Podcasts beschäftigen sich häufig mit düsteren oder belastenden Themen w
 
 ## Quellen / Hinweise
 
+- [Mitschnitt auf Steady](https://steady.page/2b808568-1645-4572-823a-188c4ef8a4f6/posts/1ab6a77f-7ced-48b9-ab68-30fcae59881e) – für Inhaber:innen des Digitaltickets, abrufbar bis Ende September 2027
 - [somanyvoices.de: Feel Good gegen den Weltschmerz](https://somanyvoices.de/programm-26/gegen-den-weltschmerz/)
 - [Programm So Many Voices 2026](https://somanyvoices.de/programm-26/)
 

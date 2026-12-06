@@ -10,6 +10,7 @@ event: "[[So many voices 2026]]"
 guid: c0528ad4-db3e-5a00-9d6e-19336752e062
 speakers:
   - "[[Maximilian Karasz]]"
+recording: https://steady.page/2b808568-1645-4572-823a-188c4ef8a4f6/posts/d424aeb8-a164-473f-a3f3-1960f1317859
 source: community
 checked: false
 ---
@@ -22,5 +23,6 @@ Viele Stunden Recherche und Vorbereitung, Aufzeichnung… und dann? Dann sind s�
 
 ## Quellen / Hinweise
 
+- [Mitschnitt auf Steady](https://steady.page/2b808568-1645-4572-823a-188c4ef8a4f6/posts/d424aeb8-a164-473f-a3f3-1960f1317859) – für Inhaber:innen des Digitaltickets, abrufbar bis Ende September 2027
 - [somanyvoices.de: Was weiß dein Podcast-Archiv?](https://somanyvoices.de/programm-26/was-weiss-dein-podcast-archiv/)
 - [Programm So Many Voices 2026](https://somanyvoices.de/programm-26/)

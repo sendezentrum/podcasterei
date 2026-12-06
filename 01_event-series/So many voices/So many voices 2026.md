@@ -82,5 +82,7 @@ Programm erstmals bis in den Samstagnachmittag verlängert; Workshop-Bereich auf
 
 ## Quellen / Hinweise
 
+- [Mitschnitte auf Steady](https://steady.page/de/somanyvoices-26/posts) – 15 Sessions (Große Bühne und Workshop-Raum), für Inhaber:innen des Digitaltickets bis Ende September 2027; [RSS](https://steady.page/de/somanyvoices-26/rss)
+- [Was bisher geschah… (Steady)](https://steady.page/2b808568-1645-4572-823a-188c4ef8a4f6/posts/3ed3b365-8d88-4945-beaa-a60bc8a0c7d7) – Zusammenfassung von Lukas Schöne
 - [Programm So Many Voices 2026](https://somanyvoices.de/programm-26/)
 - Fahrplan (c3voc schedule.json): `raw/events/somanyvoices/somanyvoices2026.schedule-v1.json` (frab-kompatibel), `…schedule-v2.json` (vollständig, mit Speaker-Bios)

@@ -11,6 +11,8 @@ guid: 8038cd32-0cf4-5e98-99cd-8bfa07f39dec
 speakers:
   - "[[Camille Laveu]]"
   - "[[Isabella Huber]]"
+  - "[[Merle Hömberg]]"
+recording: https://steady.page/2b808568-1645-4572-823a-188c4ef8a4f6/posts/6d8cca2e-ec90-44c3-b252-9c67bde5da1e
 source: community
 checked: false
 ---
@@ -23,6 +25,7 @@ Die beiden wichtigsten Audioplattformen in Deutschland sind YouTube und Spotify 
 
 ## Quellen / Hinweise
 
+- [Mitschnitt auf Steady](https://steady.page/2b808568-1645-4572-823a-188c4ef8a4f6/posts/6d8cca2e-ec90-44c3-b252-9c67bde5da1e) – für Inhaber:innen des Digitaltickets, abrufbar bis Ende September 2027; laut Mitschnitt mit Merle Hömberg als dritter Speakerin (nicht im Programm)
 - [somanyvoices.de: Vom Podcast zum YouTube-Format](https://somanyvoices.de/programm-26/vom-podcast-zum-youtube-format/)
 - [Programm So Many Voices 2026](https://somanyvoices.de/programm-26/)
 
